@@ -1,0 +1,5959 @@
+{
+  "description": "\u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u043f\u043e\u043b\u043d\u043e\u0433\u043e \u043f\u0435\u0440\u0435\u0431\u043e\u0440\u0430 \u0434\u043b\u044f \u043a\u0430\u0436\u0434\u043e\u0439 \u0437\u0430\u0434\u0430\u0447\u0438",
+  "n": 24,
+  "amax": 20971520,
+  "results": [
+    {
+      "task_index": 1,
+      "vector_id": 0,
+      "target": 51466409,
+      "first_solution_time": 0.4494929313659668,
+      "all_solutions_time": 4.871307611465454,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 2,
+      "vector_id": 0,
+      "target": 105788293,
+      "first_solution_time": 1.2444214820861816,
+      "all_solutions_time": 4.52483868598938,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 3,
+      "vector_id": 0,
+      "target": 97900930,
+      "first_solution_time": 2.388176441192627,
+      "all_solutions_time": 4.778388500213623,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 4,
+      "vector_id": 0,
+      "target": 71397933,
+      "first_solution_time": 2.2771012783050537,
+      "all_solutions_time": 4.506428003311157,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 5,
+      "vector_id": 0,
+      "target": 49523465,
+      "first_solution_time": 0.03825998306274414,
+      "all_solutions_time": 4.498334884643555,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 6,
+      "vector_id": 0,
+      "target": 27434733,
+      "first_solution_time": 1.5146522521972656,
+      "all_solutions_time": 4.623750448226929,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 7,
+      "vector_id": 0,
+      "target": 84812114,
+      "first_solution_time": 1.1319539546966553,
+      "all_solutions_time": 4.476829528808594,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 8,
+      "vector_id": 0,
+      "target": 68308116,
+      "first_solution_time": 0.1306912899017334,
+      "all_solutions_time": 4.328117847442627,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 9,
+      "vector_id": 0,
+      "target": 109515618,
+      "first_solution_time": 0.13053059577941895,
+      "all_solutions_time": 4.820358037948608,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 10,
+      "vector_id": 0,
+      "target": 29337012,
+      "first_solution_time": 1.1486802101135254,
+      "all_solutions_time": 4.477225303649902,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 11,
+      "vector_id": 0,
+      "target": 110894022,
+      "first_solution_time": 4.680349826812744,
+      "all_solutions_time": 5.089336633682251,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 12,
+      "vector_id": 1,
+      "target": 87075373,
+      "first_solution_time": 3.6991467475891113,
+      "all_solutions_time": 4.471967935562134,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 13,
+      "vector_id": 1,
+      "target": 113756697,
+      "first_solution_time": 0.0076122283935546875,
+      "all_solutions_time": 4.794001579284668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 14,
+      "vector_id": 1,
+      "target": 111734099,
+      "first_solution_time": 2.7233991622924805,
+      "all_solutions_time": 4.503559589385986,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 15,
+      "vector_id": 1,
+      "target": 81069577,
+      "first_solution_time": 0.3094942569732666,
+      "all_solutions_time": 4.496347665786743,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 16,
+      "vector_id": 1,
+      "target": 76033720,
+      "first_solution_time": 0.5803408622741699,
+      "all_solutions_time": 4.46277379989624,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 17,
+      "vector_id": 1,
+      "target": 63733569,
+      "first_solution_time": 2.245353937149048,
+      "all_solutions_time": 4.469444513320923,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 18,
+      "vector_id": 1,
+      "target": 125563293,
+      "first_solution_time": 3.492842197418213,
+      "all_solutions_time": 4.500726938247681,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 19,
+      "vector_id": 1,
+      "target": 89779300,
+      "first_solution_time": 0.9939615726470947,
+      "all_solutions_time": 4.4771623611450195,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 20,
+      "vector_id": 1,
+      "target": 72797333,
+      "first_solution_time": 0.24414396286010742,
+      "all_solutions_time": 4.4780192375183105,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 21,
+      "vector_id": 1,
+      "target": 75444685,
+      "first_solution_time": 0.08874654769897461,
+      "all_solutions_time": 4.463758945465088,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 22,
+      "vector_id": 1,
+      "target": 84240138,
+      "first_solution_time": 0.019191980361938477,
+      "all_solutions_time": 4.543795585632324,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 23,
+      "vector_id": 1,
+      "target": 50264322,
+      "first_solution_time": 0.8270413875579834,
+      "all_solutions_time": 4.553281307220459,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 24,
+      "vector_id": 1,
+      "target": 21072067,
+      "first_solution_time": 0.009224653244018555,
+      "all_solutions_time": 4.495055913925171,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 25,
+      "vector_id": 1,
+      "target": 99153438,
+      "first_solution_time": 2.330824375152588,
+      "all_solutions_time": 4.50736665725708,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 26,
+      "vector_id": 1,
+      "target": 100000119,
+      "first_solution_time": 0.14776277542114258,
+      "all_solutions_time": 4.477932453155518,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 27,
+      "vector_id": 1,
+      "target": 12495576,
+      "first_solution_time": 0.27250027656555176,
+      "all_solutions_time": 4.447303056716919,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 28,
+      "vector_id": 1,
+      "target": 15271344,
+      "first_solution_time": 0.03365969657897949,
+      "all_solutions_time": 4.443291664123535,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 29,
+      "vector_id": 2,
+      "target": 126934957,
+      "first_solution_time": 1.6714181900024414,
+      "all_solutions_time": 4.534668445587158,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 30,
+      "vector_id": 2,
+      "target": 114230962,
+      "first_solution_time": 1.4708349704742432,
+      "all_solutions_time": 4.499961614608765,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 31,
+      "vector_id": 2,
+      "target": 80092033,
+      "first_solution_time": 0.013412237167358398,
+      "all_solutions_time": 4.441882133483887,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 32,
+      "vector_id": 2,
+      "target": 172896090,
+      "first_solution_time": 0.5941925048828125,
+      "all_solutions_time": 4.4856858253479,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 33,
+      "vector_id": 2,
+      "target": 96466472,
+      "first_solution_time": 0.004404544830322266,
+      "all_solutions_time": 4.457685708999634,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 34,
+      "vector_id": 2,
+      "target": 114368346,
+      "first_solution_time": 0.9522073268890381,
+      "all_solutions_time": 4.469696283340454,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 35,
+      "vector_id": 2,
+      "target": 80323816,
+      "first_solution_time": 1.3594989776611328,
+      "all_solutions_time": 4.450292587280273,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 36,
+      "vector_id": 2,
+      "target": 123060482,
+      "first_solution_time": 2.90600323677063,
+      "all_solutions_time": 4.479604005813599,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 37,
+      "vector_id": 2,
+      "target": 106421525,
+      "first_solution_time": 3.0684595108032227,
+      "all_solutions_time": 4.458252906799316,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 38,
+      "vector_id": 2,
+      "target": 83711033,
+      "first_solution_time": 0.0004837512969970703,
+      "all_solutions_time": 4.427436351776123,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 39,
+      "vector_id": 2,
+      "target": 42879341,
+      "first_solution_time": 0.002164125442504883,
+      "all_solutions_time": 4.434890508651733,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 40,
+      "vector_id": 2,
+      "target": 53958902,
+      "first_solution_time": 0.00014591217041015625,
+      "all_solutions_time": 4.448877573013306,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 41,
+      "vector_id": 2,
+      "target": 47952139,
+      "first_solution_time": 0.10230469703674316,
+      "all_solutions_time": 4.283839702606201,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 42,
+      "vector_id": 2,
+      "target": 41625670,
+      "first_solution_time": 1.5317862033843994,
+      "all_solutions_time": 4.646738290786743,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 43,
+      "vector_id": 2,
+      "target": 124475610,
+      "first_solution_time": 1.8745648860931396,
+      "all_solutions_time": 4.8838725090026855,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 44,
+      "vector_id": 2,
+      "target": 135091272,
+      "first_solution_time": 0.17691659927368164,
+      "all_solutions_time": 4.205874443054199,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 45,
+      "vector_id": 2,
+      "target": 54805455,
+      "first_solution_time": 0.03798174858093262,
+      "all_solutions_time": 4.37744665145874,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 46,
+      "vector_id": 3,
+      "target": 33622423,
+      "first_solution_time": 1.9073486328125e-05,
+      "all_solutions_time": 4.744197130203247,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 47,
+      "vector_id": 3,
+      "target": 105335361,
+      "first_solution_time": 1.6110622882843018,
+      "all_solutions_time": 4.660455942153931,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 48,
+      "vector_id": 3,
+      "target": 57455306,
+      "first_solution_time": 0.5975391864776611,
+      "all_solutions_time": 4.765820264816284,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 49,
+      "vector_id": 3,
+      "target": 51070574,
+      "first_solution_time": 1.7994749546051025,
+      "all_solutions_time": 4.651415824890137,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 50,
+      "vector_id": 3,
+      "target": 87213118,
+      "first_solution_time": 1.2992875576019287,
+      "all_solutions_time": 4.598149061203003,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 51,
+      "vector_id": 3,
+      "target": 87782704,
+      "first_solution_time": 0.3488776683807373,
+      "all_solutions_time": 4.678460121154785,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 52,
+      "vector_id": 3,
+      "target": 75115664,
+      "first_solution_time": 3.8027079105377197,
+      "all_solutions_time": 4.660292148590088,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 53,
+      "vector_id": 3,
+      "target": 94493798,
+      "first_solution_time": 0.8986325263977051,
+      "all_solutions_time": 4.509154558181763,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 54,
+      "vector_id": 3,
+      "target": 123258282,
+      "first_solution_time": 1.9912705421447754,
+      "all_solutions_time": 4.479730606079102,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 55,
+      "vector_id": 3,
+      "target": 105094807,
+      "first_solution_time": 0.6792418956756592,
+      "all_solutions_time": 4.66255259513855,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 56,
+      "vector_id": 3,
+      "target": 54257428,
+      "first_solution_time": 0.01752328872680664,
+      "all_solutions_time": 4.5764710903167725,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 57,
+      "vector_id": 4,
+      "target": 116685878,
+      "first_solution_time": 0.37763094902038574,
+      "all_solutions_time": 4.750898838043213,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 58,
+      "vector_id": 4,
+      "target": 33711832,
+      "first_solution_time": 1.1492140293121338,
+      "all_solutions_time": 4.600814342498779,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 59,
+      "vector_id": 4,
+      "target": 72009898,
+      "first_solution_time": 0.704326868057251,
+      "all_solutions_time": 4.135498762130737,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 60,
+      "vector_id": 4,
+      "target": 116956759,
+      "first_solution_time": 0.053969383239746094,
+      "all_solutions_time": 4.582048177719116,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 61,
+      "vector_id": 4,
+      "target": 101478490,
+      "first_solution_time": 0.8813221454620361,
+      "all_solutions_time": 4.452093124389648,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 62,
+      "vector_id": 4,
+      "target": 124865400,
+      "first_solution_time": 1.0014433860778809,
+      "all_solutions_time": 4.452596187591553,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 63,
+      "vector_id": 4,
+      "target": 76998433,
+      "first_solution_time": 1.1368229389190674,
+      "all_solutions_time": 4.461530447006226,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 64,
+      "vector_id": 4,
+      "target": 68967968,
+      "first_solution_time": 0.16992425918579102,
+      "all_solutions_time": 4.478190898895264,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 65,
+      "vector_id": 4,
+      "target": 55052099,
+      "first_solution_time": 0.008641958236694336,
+      "all_solutions_time": 4.442945241928101,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 66,
+      "vector_id": 4,
+      "target": 130645600,
+      "first_solution_time": 2.3860301971435547,
+      "all_solutions_time": 4.464721202850342,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 67,
+      "vector_id": 4,
+      "target": 67093488,
+      "first_solution_time": 0.3901481628417969,
+      "all_solutions_time": 4.461780309677124,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 68,
+      "vector_id": 4,
+      "target": 32473721,
+      "first_solution_time": 0.008655548095703125,
+      "all_solutions_time": 4.418028116226196,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 69,
+      "vector_id": 4,
+      "target": 60627654,
+      "first_solution_time": 0.5515925884246826,
+      "all_solutions_time": 4.425137996673584,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 70,
+      "vector_id": 4,
+      "target": 93897633,
+      "first_solution_time": 1.6977033615112305,
+      "all_solutions_time": 4.438422679901123,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 71,
+      "vector_id": 4,
+      "target": 59592498,
+      "first_solution_time": 1.1163735389709473,
+      "all_solutions_time": 4.454834222793579,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 72,
+      "vector_id": 4,
+      "target": 138490418,
+      "first_solution_time": 1.9973688125610352,
+      "all_solutions_time": 4.709226369857788,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 73,
+      "vector_id": 5,
+      "target": 38372295,
+      "first_solution_time": 0.004613399505615234,
+      "all_solutions_time": 4.42818546295166,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 74,
+      "vector_id": 5,
+      "target": 71236145,
+      "first_solution_time": 2.0050811767578125,
+      "all_solutions_time": 4.342346668243408,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 75,
+      "vector_id": 5,
+      "target": 73325089,
+      "first_solution_time": 0.3152327537536621,
+      "all_solutions_time": 4.504674911499023,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 76,
+      "vector_id": 5,
+      "target": 96691262,
+      "first_solution_time": 1.8374526500701904,
+      "all_solutions_time": 4.59878134727478,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 77,
+      "vector_id": 5,
+      "target": 48017720,
+      "first_solution_time": 2.2352380752563477,
+      "all_solutions_time": 4.46026086807251,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 78,
+      "vector_id": 5,
+      "target": 27799097,
+      "first_solution_time": 1.1340773105621338,
+      "all_solutions_time": 4.478308439254761,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 79,
+      "vector_id": 5,
+      "target": 55401746,
+      "first_solution_time": 0.4846341609954834,
+      "all_solutions_time": 4.45158576965332,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 80,
+      "vector_id": 5,
+      "target": 51621550,
+      "first_solution_time": 2.242422103881836,
+      "all_solutions_time": 4.458084583282471,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 81,
+      "vector_id": 5,
+      "target": 82186321,
+      "first_solution_time": 1.7392833232879639,
+      "all_solutions_time": 4.550771236419678,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 82,
+      "vector_id": 5,
+      "target": 95507654,
+      "first_solution_time": 0.6129269599914551,
+      "all_solutions_time": 4.542452573776245,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 83,
+      "vector_id": 5,
+      "target": 41693915,
+      "first_solution_time": 0.6896369457244873,
+      "all_solutions_time": 4.463200569152832,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 84,
+      "vector_id": 5,
+      "target": 39627324,
+      "first_solution_time": 0.0708930492401123,
+      "all_solutions_time": 4.451807975769043,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 85,
+      "vector_id": 5,
+      "target": 87782702,
+      "first_solution_time": 0.6796858310699463,
+      "all_solutions_time": 4.545017957687378,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 86,
+      "vector_id": 5,
+      "target": 31621429,
+      "first_solution_time": 2.244769334793091,
+      "all_solutions_time": 4.468880891799927,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 87,
+      "vector_id": 6,
+      "target": 91472468,
+      "first_solution_time": 3.2442338466644287,
+      "all_solutions_time": 4.498676776885986,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 88,
+      "vector_id": 6,
+      "target": 119875931,
+      "first_solution_time": 0.8454413414001465,
+      "all_solutions_time": 4.491039514541626,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 89,
+      "vector_id": 6,
+      "target": 46700414,
+      "first_solution_time": 2.2253618240356445,
+      "all_solutions_time": 4.447289228439331,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 90,
+      "vector_id": 6,
+      "target": 92119679,
+      "first_solution_time": 0.3551483154296875,
+      "all_solutions_time": 4.516008377075195,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 91,
+      "vector_id": 6,
+      "target": 79228231,
+      "first_solution_time": 2.7386832237243652,
+      "all_solutions_time": 4.467092514038086,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 92,
+      "vector_id": 6,
+      "target": 49230361,
+      "first_solution_time": 0.055991411209106445,
+      "all_solutions_time": 4.497266054153442,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 93,
+      "vector_id": 6,
+      "target": 76794110,
+      "first_solution_time": 0.42650341987609863,
+      "all_solutions_time": 4.470922231674194,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 94,
+      "vector_id": 6,
+      "target": 24042615,
+      "first_solution_time": 0.019061803817749023,
+      "all_solutions_time": 4.453669548034668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 95,
+      "vector_id": 6,
+      "target": 134578287,
+      "first_solution_time": 1.1607983112335205,
+      "all_solutions_time": 4.534383535385132,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 96,
+      "vector_id": 6,
+      "target": 83672116,
+      "first_solution_time": 4.094637393951416,
+      "all_solutions_time": 4.440497398376465,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 97,
+      "vector_id": 6,
+      "target": 91527953,
+      "first_solution_time": 3.4114670753479004,
+      "all_solutions_time": 4.4716949462890625,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 98,
+      "vector_id": 6,
+      "target": 128339918,
+      "first_solution_time": 0.738316535949707,
+      "all_solutions_time": 4.536820650100708,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 99,
+      "vector_id": 6,
+      "target": 58801900,
+      "first_solution_time": 0.04202413558959961,
+      "all_solutions_time": 4.45328164100647,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 100,
+      "vector_id": 6,
+      "target": 87817766,
+      "first_solution_time": 1.135561227798462,
+      "all_solutions_time": 4.444372892379761,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 101,
+      "vector_id": 6,
+      "target": 21460945,
+      "first_solution_time": 0.10981011390686035,
+      "all_solutions_time": 4.499810695648193,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 102,
+      "vector_id": 6,
+      "target": 111887729,
+      "first_solution_time": 1.4489269256591797,
+      "all_solutions_time": 4.494703769683838,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 103,
+      "vector_id": 6,
+      "target": 45508381,
+      "first_solution_time": 1.1085586547851562,
+      "all_solutions_time": 4.498296022415161,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 104,
+      "vector_id": 6,
+      "target": 27892369,
+      "first_solution_time": 2.2260563373565674,
+      "all_solutions_time": 4.44954776763916,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 105,
+      "vector_id": 6,
+      "target": 110719000,
+      "first_solution_time": 3.7266790866851807,
+      "all_solutions_time": 4.516796350479126,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 106,
+      "vector_id": 6,
+      "target": 42252200,
+      "first_solution_time": 1.675417423248291,
+      "all_solutions_time": 4.4907636642456055,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 107,
+      "vector_id": 7,
+      "target": 107906846,
+      "first_solution_time": 0.9843940734863281,
+      "all_solutions_time": 4.567739725112915,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 108,
+      "vector_id": 7,
+      "target": 72004515,
+      "first_solution_time": 0.3037912845611572,
+      "all_solutions_time": 4.64464545249939,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 109,
+      "vector_id": 7,
+      "target": 75462696,
+      "first_solution_time": 0.28309202194213867,
+      "all_solutions_time": 4.454591512680054,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 110,
+      "vector_id": 7,
+      "target": 71397059,
+      "first_solution_time": 0.2462158203125,
+      "all_solutions_time": 4.697481393814087,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 111,
+      "vector_id": 7,
+      "target": 64550195,
+      "first_solution_time": 0.6045455932617188,
+      "all_solutions_time": 4.59660792350769,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 112,
+      "vector_id": 7,
+      "target": 66025610,
+      "first_solution_time": 2.2607784271240234,
+      "all_solutions_time": 4.512830018997192,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 113,
+      "vector_id": 7,
+      "target": 85008306,
+      "first_solution_time": 0.6761267185211182,
+      "all_solutions_time": 4.536559581756592,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 114,
+      "vector_id": 7,
+      "target": 80590621,
+      "first_solution_time": 2.257206439971924,
+      "all_solutions_time": 4.50773286819458,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 115,
+      "vector_id": 7,
+      "target": 53488534,
+      "first_solution_time": 2.239771842956543,
+      "all_solutions_time": 4.454329013824463,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 116,
+      "vector_id": 7,
+      "target": 105423845,
+      "first_solution_time": 1.5943472385406494,
+      "all_solutions_time": 4.549130439758301,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 117,
+      "vector_id": 7,
+      "target": 57428878,
+      "first_solution_time": 1.1644937992095947,
+      "all_solutions_time": 4.552855014801025,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 118,
+      "vector_id": 7,
+      "target": 70567498,
+      "first_solution_time": 1.7448530197143555,
+      "all_solutions_time": 4.446329116821289,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 119,
+      "vector_id": 7,
+      "target": 67648650,
+      "first_solution_time": 0.031690359115600586,
+      "all_solutions_time": 4.473490476608276,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 120,
+      "vector_id": 7,
+      "target": 29707369,
+      "first_solution_time": 2.2618002891540527,
+      "all_solutions_time": 4.484337568283081,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 121,
+      "vector_id": 7,
+      "target": 69841963,
+      "first_solution_time": 2.966193914413452,
+      "all_solutions_time": 4.495922803878784,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 122,
+      "vector_id": 7,
+      "target": 97300365,
+      "first_solution_time": 0.6980702877044678,
+      "all_solutions_time": 4.541167497634888,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 123,
+      "vector_id": 7,
+      "target": 118839239,
+      "first_solution_time": 0.2999124526977539,
+      "all_solutions_time": 4.564895391464233,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 124,
+      "vector_id": 7,
+      "target": 128221145,
+      "first_solution_time": 3.242147445678711,
+      "all_solutions_time": 4.547472953796387,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 125,
+      "vector_id": 7,
+      "target": 61628089,
+      "first_solution_time": 0.8620798587799072,
+      "all_solutions_time": 4.67692494392395,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 126,
+      "vector_id": 8,
+      "target": 39650954,
+      "first_solution_time": 0.29744791984558105,
+      "all_solutions_time": 4.45902156829834,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 127,
+      "vector_id": 8,
+      "target": 31346617,
+      "first_solution_time": 0.4135715961456299,
+      "all_solutions_time": 4.451868534088135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 128,
+      "vector_id": 8,
+      "target": 65335734,
+      "first_solution_time": 0.6083259582519531,
+      "all_solutions_time": 4.513192415237427,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 129,
+      "vector_id": 8,
+      "target": 119773698,
+      "first_solution_time": 2.7348594665527344,
+      "all_solutions_time": 4.764663219451904,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 130,
+      "vector_id": 8,
+      "target": 85657569,
+      "first_solution_time": 0.03713226318359375,
+      "all_solutions_time": 4.7567384243011475,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 131,
+      "vector_id": 8,
+      "target": 12691973,
+      "first_solution_time": 0.6883065700531006,
+      "all_solutions_time": 4.685555458068848,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 132,
+      "vector_id": 8,
+      "target": 31591052,
+      "first_solution_time": 0.052848100662231445,
+      "all_solutions_time": 4.459213972091675,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 133,
+      "vector_id": 8,
+      "target": 107546736,
+      "first_solution_time": 0.8418502807617188,
+      "all_solutions_time": 4.491228342056274,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 134,
+      "vector_id": 8,
+      "target": 36482781,
+      "first_solution_time": 0.08849430084228516,
+      "all_solutions_time": 4.435437202453613,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 135,
+      "vector_id": 8,
+      "target": 112025262,
+      "first_solution_time": 3.963390827178955,
+      "all_solutions_time": 4.476812124252319,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 136,
+      "vector_id": 8,
+      "target": 26944266,
+      "first_solution_time": 0.0010597705841064453,
+      "all_solutions_time": 4.4564595222473145,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 137,
+      "vector_id": 8,
+      "target": 122606834,
+      "first_solution_time": 0.5258245468139648,
+      "all_solutions_time": 4.501365423202515,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 138,
+      "vector_id": 8,
+      "target": 39219060,
+      "first_solution_time": 0.1436934471130371,
+      "all_solutions_time": 4.454164505004883,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 139,
+      "vector_id": 8,
+      "target": 70390867,
+      "first_solution_time": 1.7490630149841309,
+      "all_solutions_time": 4.43037748336792,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 140,
+      "vector_id": 9,
+      "target": 91013385,
+      "first_solution_time": 1.4825208187103271,
+      "all_solutions_time": 4.460004091262817,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 141,
+      "vector_id": 9,
+      "target": 28746681,
+      "first_solution_time": 0.15865802764892578,
+      "all_solutions_time": 4.452099323272705,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 142,
+      "vector_id": 9,
+      "target": 33232123,
+      "first_solution_time": 0.004312038421630859,
+      "all_solutions_time": 4.474742412567139,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 143,
+      "vector_id": 9,
+      "target": 66362193,
+      "first_solution_time": 0.8574423789978027,
+      "all_solutions_time": 4.438355207443237,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 144,
+      "vector_id": 9,
+      "target": 39065606,
+      "first_solution_time": 0.009611129760742188,
+      "all_solutions_time": 4.481033802032471,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 145,
+      "vector_id": 9,
+      "target": 114086969,
+      "first_solution_time": 4.046402454376221,
+      "all_solutions_time": 4.525626182556152,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 146,
+      "vector_id": 9,
+      "target": 22037976,
+      "first_solution_time": 0.05443549156188965,
+      "all_solutions_time": 4.44854736328125,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 147,
+      "vector_id": 9,
+      "target": 30907381,
+      "first_solution_time": 1.0922188758850098,
+      "all_solutions_time": 4.4317238330841064,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 148,
+      "vector_id": 9,
+      "target": 83606948,
+      "first_solution_time": 2.0285329818725586,
+      "all_solutions_time": 4.5291993618011475,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 149,
+      "vector_id": 9,
+      "target": 71403253,
+      "first_solution_time": 1.1573286056518555,
+      "all_solutions_time": 4.478576183319092,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 150,
+      "vector_id": 9,
+      "target": 38852531,
+      "first_solution_time": 2.3450069427490234,
+      "all_solutions_time": 4.420492172241211,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 151,
+      "vector_id": 9,
+      "target": 100895659,
+      "first_solution_time": 2.335405111312866,
+      "all_solutions_time": 4.489735126495361,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 152,
+      "vector_id": 10,
+      "target": 93137786,
+      "first_solution_time": 3.5288100242614746,
+      "all_solutions_time": 4.44222617149353,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 153,
+      "vector_id": 10,
+      "target": 148632638,
+      "first_solution_time": 1.8279178142547607,
+      "all_solutions_time": 4.513858795166016,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 154,
+      "vector_id": 10,
+      "target": 71250322,
+      "first_solution_time": 0.24244451522827148,
+      "all_solutions_time": 4.443780422210693,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 155,
+      "vector_id": 10,
+      "target": 59698751,
+      "first_solution_time": 2.2088725566864014,
+      "all_solutions_time": 4.440445184707642,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 156,
+      "vector_id": 10,
+      "target": 45973125,
+      "first_solution_time": 0.1458587646484375,
+      "all_solutions_time": 4.430315017700195,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 157,
+      "vector_id": 10,
+      "target": 67956783,
+      "first_solution_time": 0.035021066665649414,
+      "all_solutions_time": 4.456401348114014,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 158,
+      "vector_id": 10,
+      "target": 30431698,
+      "first_solution_time": 0.005268573760986328,
+      "all_solutions_time": 4.449406623840332,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 159,
+      "vector_id": 10,
+      "target": 80186875,
+      "first_solution_time": 2.5626518726348877,
+      "all_solutions_time": 4.512830495834351,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 160,
+      "vector_id": 10,
+      "target": 93636247,
+      "first_solution_time": 2.3463234901428223,
+      "all_solutions_time": 4.476301193237305,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 161,
+      "vector_id": 10,
+      "target": 73691309,
+      "first_solution_time": 0.1490035057067871,
+      "all_solutions_time": 4.423726797103882,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 162,
+      "vector_id": 10,
+      "target": 22178636,
+      "first_solution_time": 0.050322532653808594,
+      "all_solutions_time": 4.420828104019165,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 163,
+      "vector_id": 10,
+      "target": 110836582,
+      "first_solution_time": 1.417569875717163,
+      "all_solutions_time": 4.496985673904419,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 164,
+      "vector_id": 10,
+      "target": 70254985,
+      "first_solution_time": 0.28151416778564453,
+      "all_solutions_time": 4.425519227981567,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 165,
+      "vector_id": 10,
+      "target": 96349659,
+      "first_solution_time": 1.1618435382843018,
+      "all_solutions_time": 4.470759391784668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 166,
+      "vector_id": 11,
+      "target": 23307605,
+      "first_solution_time": 0.1423959732055664,
+      "all_solutions_time": 4.453901767730713,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 167,
+      "vector_id": 11,
+      "target": 83531372,
+      "first_solution_time": 0.5629253387451172,
+      "all_solutions_time": 4.4477057456970215,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 168,
+      "vector_id": 11,
+      "target": 99348878,
+      "first_solution_time": 0.478712797164917,
+      "all_solutions_time": 4.461097002029419,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 169,
+      "vector_id": 11,
+      "target": 66942066,
+      "first_solution_time": 0.1917579174041748,
+      "all_solutions_time": 4.443376541137695,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 170,
+      "vector_id": 11,
+      "target": 58260228,
+      "first_solution_time": 3.4319663047790527,
+      "all_solutions_time": 4.475962400436401,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 171,
+      "vector_id": 11,
+      "target": 82695690,
+      "first_solution_time": 0.6757428646087646,
+      "all_solutions_time": 4.678422451019287,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 172,
+      "vector_id": 11,
+      "target": 91801623,
+      "first_solution_time": 1.0845880508422852,
+      "all_solutions_time": 4.484217166900635,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 173,
+      "vector_id": 11,
+      "target": 98143861,
+      "first_solution_time": 3.4870874881744385,
+      "all_solutions_time": 4.510496377944946,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 174,
+      "vector_id": 11,
+      "target": 77484414,
+      "first_solution_time": 1.8959486484527588,
+      "all_solutions_time": 4.461575031280518,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 175,
+      "vector_id": 11,
+      "target": 109399598,
+      "first_solution_time": 2.3963470458984375,
+      "all_solutions_time": 4.49231219291687,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 176,
+      "vector_id": 11,
+      "target": 93784628,
+      "first_solution_time": 1.1359777450561523,
+      "all_solutions_time": 4.454911947250366,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 177,
+      "vector_id": 11,
+      "target": 34249451,
+      "first_solution_time": 1.0877480506896973,
+      "all_solutions_time": 4.45680046081543,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 178,
+      "vector_id": 12,
+      "target": 76198012,
+      "first_solution_time": 3.620483636856079,
+      "all_solutions_time": 4.4790260791778564,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 179,
+      "vector_id": 12,
+      "target": 64330459,
+      "first_solution_time": 3.9712045192718506,
+      "all_solutions_time": 4.4575042724609375,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 180,
+      "vector_id": 12,
+      "target": 82007914,
+      "first_solution_time": 2.2984585762023926,
+      "all_solutions_time": 4.513051748275757,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 181,
+      "vector_id": 12,
+      "target": 17942188,
+      "first_solution_time": 0.3126027584075928,
+      "all_solutions_time": 4.441741228103638,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 182,
+      "vector_id": 12,
+      "target": 57992710,
+      "first_solution_time": 1.4645342826843262,
+      "all_solutions_time": 4.537276744842529,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 183,
+      "vector_id": 12,
+      "target": 78597429,
+      "first_solution_time": 2.2747209072113037,
+      "all_solutions_time": 4.528265714645386,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 184,
+      "vector_id": 12,
+      "target": 80698605,
+      "first_solution_time": 2.387718439102173,
+      "all_solutions_time": 4.4741435050964355,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 185,
+      "vector_id": 12,
+      "target": 28096441,
+      "first_solution_time": 0.0015633106231689453,
+      "all_solutions_time": 4.418313264846802,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 186,
+      "vector_id": 12,
+      "target": 22819150,
+      "first_solution_time": 0.5827434062957764,
+      "all_solutions_time": 4.43060564994812,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 187,
+      "vector_id": 12,
+      "target": 31514031,
+      "first_solution_time": 0.04422950744628906,
+      "all_solutions_time": 4.458301305770874,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 188,
+      "vector_id": 12,
+      "target": 40993020,
+      "first_solution_time": 2.246293306350708,
+      "all_solutions_time": 4.447617292404175,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 189,
+      "vector_id": 12,
+      "target": 27270135,
+      "first_solution_time": 0.6316657066345215,
+      "all_solutions_time": 4.507067918777466,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 190,
+      "vector_id": 12,
+      "target": 37009086,
+      "first_solution_time": 0.337235689163208,
+      "all_solutions_time": 4.432743310928345,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 191,
+      "vector_id": 12,
+      "target": 44190620,
+      "first_solution_time": 2.225247621536255,
+      "all_solutions_time": 4.466231107711792,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 192,
+      "vector_id": 12,
+      "target": 66679697,
+      "first_solution_time": 0.6384289264678955,
+      "all_solutions_time": 4.5242578983306885,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 193,
+      "vector_id": 13,
+      "target": 65144019,
+      "first_solution_time": 0.00553441047668457,
+      "all_solutions_time": 4.475182771682739,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 194,
+      "vector_id": 13,
+      "target": 67478509,
+      "first_solution_time": 0.5546047687530518,
+      "all_solutions_time": 4.428335189819336,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 195,
+      "vector_id": 13,
+      "target": 46441787,
+      "first_solution_time": 1.115121841430664,
+      "all_solutions_time": 4.448204517364502,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 196,
+      "vector_id": 13,
+      "target": 67246037,
+      "first_solution_time": 0.30307626724243164,
+      "all_solutions_time": 4.428384304046631,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 197,
+      "vector_id": 13,
+      "target": 39719594,
+      "first_solution_time": 0.000335693359375,
+      "all_solutions_time": 4.4513840675354,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 198,
+      "vector_id": 13,
+      "target": 24503976,
+      "first_solution_time": 0.00026798248291015625,
+      "all_solutions_time": 4.416473150253296,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 199,
+      "vector_id": 13,
+      "target": 53728322,
+      "first_solution_time": 0.5646803379058838,
+      "all_solutions_time": 4.41465950012207,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 200,
+      "vector_id": 13,
+      "target": 91824605,
+      "first_solution_time": 2.4310481548309326,
+      "all_solutions_time": 4.443456172943115,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 201,
+      "vector_id": 13,
+      "target": 126759137,
+      "first_solution_time": 0.9624724388122559,
+      "all_solutions_time": 4.480930805206299,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 202,
+      "vector_id": 13,
+      "target": 98715925,
+      "first_solution_time": 0.8804161548614502,
+      "all_solutions_time": 4.4936418533325195,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 203,
+      "vector_id": 13,
+      "target": 34223622,
+      "first_solution_time": 0.5558509826660156,
+      "all_solutions_time": 4.411113023757935,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 204,
+      "vector_id": 13,
+      "target": 28776463,
+      "first_solution_time": 0.2812049388885498,
+      "all_solutions_time": 4.439556360244751,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 205,
+      "vector_id": 13,
+      "target": 48667977,
+      "first_solution_time": 0.27820897102355957,
+      "all_solutions_time": 4.437295198440552,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 206,
+      "vector_id": 13,
+      "target": 54523852,
+      "first_solution_time": 0.5397803783416748,
+      "all_solutions_time": 4.408610105514526,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 207,
+      "vector_id": 13,
+      "target": 27629455,
+      "first_solution_time": 0.026317596435546875,
+      "all_solutions_time": 4.441190004348755,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 208,
+      "vector_id": 13,
+      "target": 44595993,
+      "first_solution_time": 1.3662445545196533,
+      "all_solutions_time": 4.4195027351379395,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 209,
+      "vector_id": 13,
+      "target": 126824799,
+      "first_solution_time": 1.9040677547454834,
+      "all_solutions_time": 4.463156461715698,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 210,
+      "vector_id": 14,
+      "target": 34123180,
+      "first_solution_time": 0.0016293525695800781,
+      "all_solutions_time": 4.406674385070801,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 211,
+      "vector_id": 14,
+      "target": 79222687,
+      "first_solution_time": 2.9938838481903076,
+      "all_solutions_time": 4.452595472335815,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 212,
+      "vector_id": 14,
+      "target": 49120678,
+      "first_solution_time": 0.5516407489776611,
+      "all_solutions_time": 4.428140163421631,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 213,
+      "vector_id": 14,
+      "target": 83128296,
+      "first_solution_time": 1.812406301498413,
+      "all_solutions_time": 4.4724040031433105,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 214,
+      "vector_id": 14,
+      "target": 87729313,
+      "first_solution_time": 0.3013458251953125,
+      "all_solutions_time": 4.469804048538208,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 215,
+      "vector_id": 14,
+      "target": 95727081,
+      "first_solution_time": 0.5809619426727295,
+      "all_solutions_time": 4.493086576461792,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 216,
+      "vector_id": 14,
+      "target": 99351405,
+      "first_solution_time": 0.4994354248046875,
+      "all_solutions_time": 4.490303993225098,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 217,
+      "vector_id": 14,
+      "target": 71824275,
+      "first_solution_time": 2.4206326007843018,
+      "all_solutions_time": 4.465915203094482,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 218,
+      "vector_id": 14,
+      "target": 22655968,
+      "first_solution_time": 0.0010838508605957031,
+      "all_solutions_time": 4.416030406951904,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 219,
+      "vector_id": 14,
+      "target": 80222511,
+      "first_solution_time": 1.834012746810913,
+      "all_solutions_time": 4.456482887268066,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 220,
+      "vector_id": 14,
+      "target": 130466874,
+      "first_solution_time": 3.7592036724090576,
+      "all_solutions_time": 4.495495319366455,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 221,
+      "vector_id": 14,
+      "target": 60359531,
+      "first_solution_time": 0.4524390697479248,
+      "all_solutions_time": 4.469553470611572,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 222,
+      "vector_id": 14,
+      "target": 107440492,
+      "first_solution_time": 3.687978744506836,
+      "all_solutions_time": 4.521384239196777,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 223,
+      "vector_id": 15,
+      "target": 100457877,
+      "first_solution_time": 2.918018102645874,
+      "all_solutions_time": 4.598584175109863,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 224,
+      "vector_id": 15,
+      "target": 24965498,
+      "first_solution_time": 4.6253204345703125e-05,
+      "all_solutions_time": 4.426532506942749,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 225,
+      "vector_id": 15,
+      "target": 75799576,
+      "first_solution_time": 2.5765457153320312,
+      "all_solutions_time": 4.46778678894043,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 226,
+      "vector_id": 15,
+      "target": 53838400,
+      "first_solution_time": 0.007394552230834961,
+      "all_solutions_time": 4.439786434173584,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 227,
+      "vector_id": 15,
+      "target": 46849534,
+      "first_solution_time": 0.06905460357666016,
+      "all_solutions_time": 4.426024436950684,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 228,
+      "vector_id": 15,
+      "target": 88591056,
+      "first_solution_time": 2.7825927734375,
+      "all_solutions_time": 4.423294544219971,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 229,
+      "vector_id": 15,
+      "target": 97964238,
+      "first_solution_time": 1.892195701599121,
+      "all_solutions_time": 4.469362020492554,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 230,
+      "vector_id": 15,
+      "target": 113642964,
+      "first_solution_time": 3.094269275665283,
+      "all_solutions_time": 4.464657306671143,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 231,
+      "vector_id": 15,
+      "target": 59170789,
+      "first_solution_time": 0.20268583297729492,
+      "all_solutions_time": 4.419126510620117,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 232,
+      "vector_id": 15,
+      "target": 79785374,
+      "first_solution_time": 0.7613444328308105,
+      "all_solutions_time": 4.4425129890441895,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 233,
+      "vector_id": 15,
+      "target": 139779985,
+      "first_solution_time": 2.908444881439209,
+      "all_solutions_time": 4.4742655754089355,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 234,
+      "vector_id": 15,
+      "target": 42083502,
+      "first_solution_time": 2.2738046646118164,
+      "all_solutions_time": 4.612675905227661,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 235,
+      "vector_id": 15,
+      "target": 51804108,
+      "first_solution_time": 1.6797380447387695,
+      "all_solutions_time": 4.454526901245117,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 236,
+      "vector_id": 15,
+      "target": 73825689,
+      "first_solution_time": 0.020457983016967773,
+      "all_solutions_time": 4.451164722442627,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 237,
+      "vector_id": 15,
+      "target": 76513271,
+      "first_solution_time": 0.7087419033050537,
+      "all_solutions_time": 4.445389747619629,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 238,
+      "vector_id": 15,
+      "target": 34467844,
+      "first_solution_time": 2.2164125442504883,
+      "all_solutions_time": 4.437885522842407,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 239,
+      "vector_id": 15,
+      "target": 61713734,
+      "first_solution_time": 0.0223543643951416,
+      "all_solutions_time": 4.422698020935059,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 240,
+      "vector_id": 15,
+      "target": 78164197,
+      "first_solution_time": 0.9750688076019287,
+      "all_solutions_time": 4.435988903045654,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 241,
+      "vector_id": 16,
+      "target": 127716649,
+      "first_solution_time": 1.2498912811279297,
+      "all_solutions_time": 4.52708625793457,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 242,
+      "vector_id": 16,
+      "target": 25816975,
+      "first_solution_time": 3.981590270996094e-05,
+      "all_solutions_time": 4.4319679737091064,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 243,
+      "vector_id": 16,
+      "target": 21625394,
+      "first_solution_time": 0.2847886085510254,
+      "all_solutions_time": 4.435317039489746,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 244,
+      "vector_id": 16,
+      "target": 75773430,
+      "first_solution_time": 0.2494645118713379,
+      "all_solutions_time": 4.451162099838257,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 245,
+      "vector_id": 16,
+      "target": 80221550,
+      "first_solution_time": 3.1183273792266846,
+      "all_solutions_time": 4.459925651550293,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 246,
+      "vector_id": 16,
+      "target": 26770508,
+      "first_solution_time": 0.005763053894042969,
+      "all_solutions_time": 4.534708023071289,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 247,
+      "vector_id": 16,
+      "target": 1340762,
+      "first_solution_time": 2.1696090698242188e-05,
+      "all_solutions_time": 4.396214723587036,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 248,
+      "vector_id": 16,
+      "target": 41453983,
+      "first_solution_time": 1.3081333637237549,
+      "all_solutions_time": 4.419943809509277,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 249,
+      "vector_id": 16,
+      "target": 118267876,
+      "first_solution_time": 0.027354955673217773,
+      "all_solutions_time": 4.483546733856201,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 250,
+      "vector_id": 16,
+      "target": 28663223,
+      "first_solution_time": 2.190701484680176,
+      "all_solutions_time": 4.401373863220215,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 251,
+      "vector_id": 16,
+      "target": 77283558,
+      "first_solution_time": 0.4171717166900635,
+      "all_solutions_time": 4.413742780685425,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 252,
+      "vector_id": 16,
+      "target": 109498911,
+      "first_solution_time": 1.529907464981079,
+      "all_solutions_time": 4.535694599151611,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 253,
+      "vector_id": 16,
+      "target": 12707797,
+      "first_solution_time": 0.3045165538787842,
+      "all_solutions_time": 4.419895648956299,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 254,
+      "vector_id": 16,
+      "target": 56459159,
+      "first_solution_time": 0.03444957733154297,
+      "all_solutions_time": 4.434590101242065,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 255,
+      "vector_id": 16,
+      "target": 22799877,
+      "first_solution_time": 3.838539123535156e-05,
+      "all_solutions_time": 4.457598447799683,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 256,
+      "vector_id": 16,
+      "target": 95824958,
+      "first_solution_time": 2.736901044845581,
+      "all_solutions_time": 4.534247159957886,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 257,
+      "vector_id": 16,
+      "target": 95390851,
+      "first_solution_time": 2.9983863830566406,
+      "all_solutions_time": 4.49752950668335,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 258,
+      "vector_id": 16,
+      "target": 58281441,
+      "first_solution_time": 2.2203304767608643,
+      "all_solutions_time": 4.453056812286377,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 259,
+      "vector_id": 17,
+      "target": 115068288,
+      "first_solution_time": 2.608283042907715,
+      "all_solutions_time": 4.497276306152344,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 260,
+      "vector_id": 17,
+      "target": 101813273,
+      "first_solution_time": 1.214116096496582,
+      "all_solutions_time": 4.454696416854858,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 261,
+      "vector_id": 17,
+      "target": 52091519,
+      "first_solution_time": 1.1125211715698242,
+      "all_solutions_time": 4.4156248569488525,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 262,
+      "vector_id": 17,
+      "target": 54627316,
+      "first_solution_time": 0.006392717361450195,
+      "all_solutions_time": 4.441734313964844,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 263,
+      "vector_id": 17,
+      "target": 108489195,
+      "first_solution_time": 0.42251133918762207,
+      "all_solutions_time": 4.455501556396484,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 264,
+      "vector_id": 17,
+      "target": 89218535,
+      "first_solution_time": 0.41159653663635254,
+      "all_solutions_time": 4.425735950469971,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 265,
+      "vector_id": 17,
+      "target": 54904261,
+      "first_solution_time": 0.5440013408660889,
+      "all_solutions_time": 4.415715217590332,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 266,
+      "vector_id": 17,
+      "target": 74358955,
+      "first_solution_time": 0.07758569717407227,
+      "all_solutions_time": 4.6216559410095215,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 267,
+      "vector_id": 17,
+      "target": 58052925,
+      "first_solution_time": 3.4164113998413086,
+      "all_solutions_time": 4.563891649246216,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 268,
+      "vector_id": 17,
+      "target": 124579517,
+      "first_solution_time": 1.0621728897094727,
+      "all_solutions_time": 4.580806732177734,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 269,
+      "vector_id": 17,
+      "target": 112792215,
+      "first_solution_time": 0.2202763557434082,
+      "all_solutions_time": 4.633866310119629,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 270,
+      "vector_id": 17,
+      "target": 54463561,
+      "first_solution_time": 0.03671979904174805,
+      "all_solutions_time": 4.4985082149505615,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 271,
+      "vector_id": 17,
+      "target": 142125031,
+      "first_solution_time": 0.5049951076507568,
+      "all_solutions_time": 4.531054973602295,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 272,
+      "vector_id": 17,
+      "target": 68027035,
+      "first_solution_time": 0.05993938446044922,
+      "all_solutions_time": 4.515685319900513,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 273,
+      "vector_id": 17,
+      "target": 31805235,
+      "first_solution_time": 0.07369494438171387,
+      "all_solutions_time": 4.436994314193726,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 274,
+      "vector_id": 18,
+      "target": 40293520,
+      "first_solution_time": 0.36311888694763184,
+      "all_solutions_time": 4.549326658248901,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 275,
+      "vector_id": 18,
+      "target": 51749286,
+      "first_solution_time": 0.10700345039367676,
+      "all_solutions_time": 4.480648994445801,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 276,
+      "vector_id": 18,
+      "target": 21676608,
+      "first_solution_time": 0.10884571075439453,
+      "all_solutions_time": 4.426941871643066,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 277,
+      "vector_id": 18,
+      "target": 85619401,
+      "first_solution_time": 0.858635425567627,
+      "all_solutions_time": 4.4685423374176025,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 278,
+      "vector_id": 18,
+      "target": 43716628,
+      "first_solution_time": 0.2786991596221924,
+      "all_solutions_time": 4.4964306354522705,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 279,
+      "vector_id": 18,
+      "target": 95548582,
+      "first_solution_time": 0.8577759265899658,
+      "all_solutions_time": 4.51857852935791,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 280,
+      "vector_id": 18,
+      "target": 31541185,
+      "first_solution_time": 2.213233232498169,
+      "all_solutions_time": 4.485846042633057,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 281,
+      "vector_id": 18,
+      "target": 125416377,
+      "first_solution_time": 1.7816407680511475,
+      "all_solutions_time": 4.5078911781311035,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 282,
+      "vector_id": 18,
+      "target": 63816096,
+      "first_solution_time": 2.195002317428589,
+      "all_solutions_time": 4.416801452636719,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 283,
+      "vector_id": 18,
+      "target": 119442598,
+      "first_solution_time": 2.9537854194641113,
+      "all_solutions_time": 4.51569128036499,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 284,
+      "vector_id": 18,
+      "target": 121337448,
+      "first_solution_time": 3.222630262374878,
+      "all_solutions_time": 4.482427358627319,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 285,
+      "vector_id": 18,
+      "target": 44045047,
+      "first_solution_time": 0.11125874519348145,
+      "all_solutions_time": 4.415759325027466,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 286,
+      "vector_id": 18,
+      "target": 50250444,
+      "first_solution_time": 2.1828558444976807,
+      "all_solutions_time": 4.404859304428101,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 287,
+      "vector_id": 18,
+      "target": 80499723,
+      "first_solution_time": 0.3650777339935303,
+      "all_solutions_time": 4.432291030883789,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 288,
+      "vector_id": 18,
+      "target": 116570088,
+      "first_solution_time": 0.12409234046936035,
+      "all_solutions_time": 4.504806756973267,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 289,
+      "vector_id": 18,
+      "target": 93191645,
+      "first_solution_time": 0.42400050163269043,
+      "all_solutions_time": 4.458899974822998,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 290,
+      "vector_id": 19,
+      "target": 101680628,
+      "first_solution_time": 2.7364580631256104,
+      "all_solutions_time": 4.4547154903411865,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 291,
+      "vector_id": 19,
+      "target": 23977136,
+      "first_solution_time": 1.0943636894226074,
+      "all_solutions_time": 4.590038061141968,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 292,
+      "vector_id": 19,
+      "target": 114374199,
+      "first_solution_time": 0.9000113010406494,
+      "all_solutions_time": 4.485425710678101,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 293,
+      "vector_id": 19,
+      "target": 104668756,
+      "first_solution_time": 0.38156867027282715,
+      "all_solutions_time": 4.489941120147705,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 294,
+      "vector_id": 19,
+      "target": 76988414,
+      "first_solution_time": 1.4270720481872559,
+      "all_solutions_time": 4.438110113143921,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 295,
+      "vector_id": 19,
+      "target": 30867809,
+      "first_solution_time": 0.0005660057067871094,
+      "all_solutions_time": 4.426114082336426,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 296,
+      "vector_id": 19,
+      "target": 70403533,
+      "first_solution_time": 0.5779178142547607,
+      "all_solutions_time": 4.401827812194824,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 297,
+      "vector_id": 19,
+      "target": 82377331,
+      "first_solution_time": 3.7806968688964844,
+      "all_solutions_time": 4.578398704528809,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 298,
+      "vector_id": 19,
+      "target": 130710618,
+      "first_solution_time": 0.6798543930053711,
+      "all_solutions_time": 4.5571722984313965,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 299,
+      "vector_id": 19,
+      "target": 44927655,
+      "first_solution_time": 2.751051902770996,
+      "all_solutions_time": 4.40844202041626,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 300,
+      "vector_id": 19,
+      "target": 98599856,
+      "first_solution_time": 2.509891986846924,
+      "all_solutions_time": 4.482506036758423,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 301,
+      "vector_id": 19,
+      "target": 116820111,
+      "first_solution_time": 0.4823417663574219,
+      "all_solutions_time": 4.502718687057495,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 302,
+      "vector_id": 19,
+      "target": 90770824,
+      "first_solution_time": 0.5644280910491943,
+      "all_solutions_time": 4.444780349731445,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 303,
+      "vector_id": 19,
+      "target": 124514549,
+      "first_solution_time": 0.4067082405090332,
+      "all_solutions_time": 4.500126838684082,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 304,
+      "vector_id": 19,
+      "target": 93441404,
+      "first_solution_time": 0.22877860069274902,
+      "all_solutions_time": 4.474296569824219,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 305,
+      "vector_id": 19,
+      "target": 45721832,
+      "first_solution_time": 2.2134368419647217,
+      "all_solutions_time": 4.422261953353882,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 306,
+      "vector_id": 20,
+      "target": 48536832,
+      "first_solution_time": 0.0024237632751464844,
+      "all_solutions_time": 4.512469053268433,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 307,
+      "vector_id": 20,
+      "target": 135691264,
+      "first_solution_time": 1.6415495872497559,
+      "all_solutions_time": 4.4675374031066895,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 308,
+      "vector_id": 20,
+      "target": 76691585,
+      "first_solution_time": 1.4346990585327148,
+      "all_solutions_time": 4.450845241546631,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 309,
+      "vector_id": 20,
+      "target": 55721731,
+      "first_solution_time": 0.16022777557373047,
+      "all_solutions_time": 4.520782947540283,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 310,
+      "vector_id": 20,
+      "target": 30106502,
+      "first_solution_time": 0.022327423095703125,
+      "all_solutions_time": 4.466449737548828,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 311,
+      "vector_id": 20,
+      "target": 76918405,
+      "first_solution_time": 2.8468360900878906,
+      "all_solutions_time": 4.468940258026123,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 312,
+      "vector_id": 20,
+      "target": 78281758,
+      "first_solution_time": 2.263213634490967,
+      "all_solutions_time": 4.4520423412323,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 313,
+      "vector_id": 20,
+      "target": 66433881,
+      "first_solution_time": 3.8297722339630127,
+      "all_solutions_time": 4.448399305343628,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 314,
+      "vector_id": 20,
+      "target": 104621561,
+      "first_solution_time": 0.916013240814209,
+      "all_solutions_time": 4.472758531570435,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 315,
+      "vector_id": 20,
+      "target": 130311815,
+      "first_solution_time": 1.4144608974456787,
+      "all_solutions_time": 4.472063779830933,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 316,
+      "vector_id": 20,
+      "target": 32447412,
+      "first_solution_time": 2.956390380859375e-05,
+      "all_solutions_time": 4.436843156814575,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 317,
+      "vector_id": 20,
+      "target": 83644528,
+      "first_solution_time": 1.4310479164123535,
+      "all_solutions_time": 4.439513683319092,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 318,
+      "vector_id": 20,
+      "target": 106961143,
+      "first_solution_time": 0.17809176445007324,
+      "all_solutions_time": 4.504297971725464,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 319,
+      "vector_id": 20,
+      "target": 55047823,
+      "first_solution_time": 0.5070362091064453,
+      "all_solutions_time": 4.4224066734313965,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 320,
+      "vector_id": 20,
+      "target": 91498189,
+      "first_solution_time": 1.861227035522461,
+      "all_solutions_time": 4.472160339355469,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 321,
+      "vector_id": 21,
+      "target": 51954493,
+      "first_solution_time": 3.326711893081665,
+      "all_solutions_time": 4.422741413116455,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 322,
+      "vector_id": 21,
+      "target": 141775981,
+      "first_solution_time": 4.322700500488281,
+      "all_solutions_time": 4.487621307373047,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 323,
+      "vector_id": 21,
+      "target": 66010749,
+      "first_solution_time": 0.022884130477905273,
+      "all_solutions_time": 4.4343225955963135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 324,
+      "vector_id": 21,
+      "target": 86819996,
+      "first_solution_time": 2.787825345993042,
+      "all_solutions_time": 4.440401315689087,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 325,
+      "vector_id": 21,
+      "target": 46967518,
+      "first_solution_time": 0.07717132568359375,
+      "all_solutions_time": 4.400963068008423,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 326,
+      "vector_id": 21,
+      "target": 21125497,
+      "first_solution_time": 0.14484906196594238,
+      "all_solutions_time": 4.426001071929932,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 327,
+      "vector_id": 21,
+      "target": 87014433,
+      "first_solution_time": 3.977184534072876,
+      "all_solutions_time": 4.475658893585205,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 328,
+      "vector_id": 21,
+      "target": 67932455,
+      "first_solution_time": 1.1674981117248535,
+      "all_solutions_time": 4.389043569564819,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 329,
+      "vector_id": 21,
+      "target": 25545681,
+      "first_solution_time": 0.07429027557373047,
+      "all_solutions_time": 4.483333110809326,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 330,
+      "vector_id": 21,
+      "target": 104157257,
+      "first_solution_time": 0.7333877086639404,
+      "all_solutions_time": 4.448737859725952,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 331,
+      "vector_id": 21,
+      "target": 125126465,
+      "first_solution_time": 3.9092469215393066,
+      "all_solutions_time": 4.525220632553101,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 332,
+      "vector_id": 21,
+      "target": 66971261,
+      "first_solution_time": 1.3684358596801758,
+      "all_solutions_time": 4.415632247924805,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 333,
+      "vector_id": 21,
+      "target": 53073285,
+      "first_solution_time": 0.004368782043457031,
+      "all_solutions_time": 4.441224575042725,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 334,
+      "vector_id": 21,
+      "target": 37376902,
+      "first_solution_time": 0.0006015300750732422,
+      "all_solutions_time": 4.5322229862213135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 335,
+      "vector_id": 21,
+      "target": 134596305,
+      "first_solution_time": 3.8103034496307373,
+      "all_solutions_time": 5.0373451709747314,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 336,
+      "vector_id": 21,
+      "target": 113583075,
+      "first_solution_time": 0.1212458610534668,
+      "all_solutions_time": 4.474609851837158,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 337,
+      "vector_id": 22,
+      "target": 96598838,
+      "first_solution_time": 2.0006868839263916,
+      "all_solutions_time": 4.43419075012207,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 338,
+      "vector_id": 22,
+      "target": 46469651,
+      "first_solution_time": 0.14774870872497559,
+      "all_solutions_time": 4.409701347351074,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 339,
+      "vector_id": 22,
+      "target": 82186668,
+      "first_solution_time": 0.5934851169586182,
+      "all_solutions_time": 4.439748525619507,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 340,
+      "vector_id": 22,
+      "target": 86347028,
+      "first_solution_time": 2.4903390407562256,
+      "all_solutions_time": 4.4260993003845215,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 341,
+      "vector_id": 22,
+      "target": 109396414,
+      "first_solution_time": 2.3637850284576416,
+      "all_solutions_time": 4.472250461578369,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 342,
+      "vector_id": 22,
+      "target": 122239355,
+      "first_solution_time": 1.8501687049865723,
+      "all_solutions_time": 4.484180688858032,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 343,
+      "vector_id": 22,
+      "target": 81718073,
+      "first_solution_time": 0.020190715789794922,
+      "all_solutions_time": 4.4403746128082275,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 344,
+      "vector_id": 22,
+      "target": 25570439,
+      "first_solution_time": 0.28274011611938477,
+      "all_solutions_time": 4.437714099884033,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 345,
+      "vector_id": 22,
+      "target": 64090640,
+      "first_solution_time": 0.543250322341919,
+      "all_solutions_time": 4.46570348739624,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 346,
+      "vector_id": 22,
+      "target": 112001423,
+      "first_solution_time": 1.2827980518341064,
+      "all_solutions_time": 4.4517621994018555,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 347,
+      "vector_id": 22,
+      "target": 110348562,
+      "first_solution_time": 2.2679851055145264,
+      "all_solutions_time": 4.461132764816284,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 348,
+      "vector_id": 22,
+      "target": 83557897,
+      "first_solution_time": 0.6128251552581787,
+      "all_solutions_time": 4.4291791915893555,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 349,
+      "vector_id": 22,
+      "target": 31685228,
+      "first_solution_time": 0.1564016342163086,
+      "all_solutions_time": 4.4453325271606445,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 350,
+      "vector_id": 23,
+      "target": 61429582,
+      "first_solution_time": 0.034384727478027344,
+      "all_solutions_time": 4.399140119552612,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 351,
+      "vector_id": 23,
+      "target": 53880893,
+      "first_solution_time": 0.5409739017486572,
+      "all_solutions_time": 4.414904356002808,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 352,
+      "vector_id": 23,
+      "target": 81536628,
+      "first_solution_time": 0.24257302284240723,
+      "all_solutions_time": 4.426496267318726,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 353,
+      "vector_id": 23,
+      "target": 47673601,
+      "first_solution_time": 3.3398869037628174,
+      "all_solutions_time": 4.409518718719482,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 354,
+      "vector_id": 23,
+      "target": 68037870,
+      "first_solution_time": 0.2758512496948242,
+      "all_solutions_time": 4.4244914054870605,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 355,
+      "vector_id": 23,
+      "target": 99647946,
+      "first_solution_time": 3.641326427459717,
+      "all_solutions_time": 4.464459180831909,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 356,
+      "vector_id": 23,
+      "target": 97934892,
+      "first_solution_time": 0.8839340209960938,
+      "all_solutions_time": 4.464104175567627,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 357,
+      "vector_id": 23,
+      "target": 41592924,
+      "first_solution_time": 1.1208806037902832,
+      "all_solutions_time": 4.406593322753906,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 358,
+      "vector_id": 23,
+      "target": 62559449,
+      "first_solution_time": 1.0956149101257324,
+      "all_solutions_time": 4.4110541343688965,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 359,
+      "vector_id": 23,
+      "target": 16572833,
+      "first_solution_time": 0.06683516502380371,
+      "all_solutions_time": 4.455629825592041,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 360,
+      "vector_id": 23,
+      "target": 18181437,
+      "first_solution_time": 0.0010755062103271484,
+      "all_solutions_time": 4.449896335601807,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 361,
+      "vector_id": 23,
+      "target": 74060936,
+      "first_solution_time": 0.2732822895050049,
+      "all_solutions_time": 4.723491907119751,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 362,
+      "vector_id": 23,
+      "target": 23055315,
+      "first_solution_time": 0.002254009246826172,
+      "all_solutions_time": 4.420804977416992,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 363,
+      "vector_id": 23,
+      "target": 89646689,
+      "first_solution_time": 0.2856485843658447,
+      "all_solutions_time": 4.249793767929077,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 364,
+      "vector_id": 23,
+      "target": 40619743,
+      "first_solution_time": 0.5380837917327881,
+      "all_solutions_time": 4.979909896850586,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 365,
+      "vector_id": 24,
+      "target": 40165588,
+      "first_solution_time": 0.0002727508544921875,
+      "all_solutions_time": 4.173120737075806,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 366,
+      "vector_id": 24,
+      "target": 129213835,
+      "first_solution_time": 0.11390089988708496,
+      "all_solutions_time": 4.502749681472778,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 367,
+      "vector_id": 24,
+      "target": 47558871,
+      "first_solution_time": 3.880801200866699,
+      "all_solutions_time": 4.437793254852295,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 368,
+      "vector_id": 24,
+      "target": 73815922,
+      "first_solution_time": 0.08439230918884277,
+      "all_solutions_time": 4.385208368301392,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 369,
+      "vector_id": 24,
+      "target": 95946586,
+      "first_solution_time": 2.2049951553344727,
+      "all_solutions_time": 4.435078859329224,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 370,
+      "vector_id": 24,
+      "target": 64467637,
+      "first_solution_time": 0.5509326457977295,
+      "all_solutions_time": 4.380274772644043,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 371,
+      "vector_id": 24,
+      "target": 107967723,
+      "first_solution_time": 0.16910266876220703,
+      "all_solutions_time": 4.445732831954956,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 372,
+      "vector_id": 24,
+      "target": 75043768,
+      "first_solution_time": 0.769831657409668,
+      "all_solutions_time": 4.3923211097717285,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 373,
+      "vector_id": 24,
+      "target": 98473761,
+      "first_solution_time": 2.4380857944488525,
+      "all_solutions_time": 4.542691946029663,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 374,
+      "vector_id": 24,
+      "target": 39060023,
+      "first_solution_time": 0.5758209228515625,
+      "all_solutions_time": 4.38549017906189,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 375,
+      "vector_id": 24,
+      "target": 44023888,
+      "first_solution_time": 2.1716971397399902,
+      "all_solutions_time": 4.378535985946655,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 376,
+      "vector_id": 24,
+      "target": 136255763,
+      "first_solution_time": 3.2795028686523438,
+      "all_solutions_time": 4.46393346786499,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 377,
+      "vector_id": 24,
+      "target": 72622070,
+      "first_solution_time": 0.0012748241424560547,
+      "all_solutions_time": 4.613680839538574,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 378,
+      "vector_id": 24,
+      "target": 94789249,
+      "first_solution_time": 1.005899429321289,
+      "all_solutions_time": 4.417967319488525,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 379,
+      "vector_id": 24,
+      "target": 78563591,
+      "first_solution_time": 0.6118841171264648,
+      "all_solutions_time": 4.444542646408081,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 380,
+      "vector_id": 24,
+      "target": 47756724,
+      "first_solution_time": 0.586540699005127,
+      "all_solutions_time": 4.4017908573150635,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 381,
+      "vector_id": 24,
+      "target": 81367961,
+      "first_solution_time": 2.2100863456726074,
+      "all_solutions_time": 4.405325412750244,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 382,
+      "vector_id": 24,
+      "target": 56440079,
+      "first_solution_time": 0.009006738662719727,
+      "all_solutions_time": 4.448155879974365,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 383,
+      "vector_id": 24,
+      "target": 112277977,
+      "first_solution_time": 0.9458069801330566,
+      "all_solutions_time": 4.517551898956299,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 384,
+      "vector_id": 24,
+      "target": 50734686,
+      "first_solution_time": 2.172846555709839,
+      "all_solutions_time": 4.374882698059082,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 385,
+      "vector_id": 25,
+      "target": 108862825,
+      "first_solution_time": 0.9765017032623291,
+      "all_solutions_time": 4.4257824420928955,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 386,
+      "vector_id": 25,
+      "target": 52380521,
+      "first_solution_time": 2.3131043910980225,
+      "all_solutions_time": 4.363834381103516,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 387,
+      "vector_id": 25,
+      "target": 102432790,
+      "first_solution_time": 0.6715433597564697,
+      "all_solutions_time": 4.428298711776733,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 388,
+      "vector_id": 25,
+      "target": 66048059,
+      "first_solution_time": 0.21705293655395508,
+      "all_solutions_time": 4.391765594482422,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 389,
+      "vector_id": 25,
+      "target": 47603971,
+      "first_solution_time": 2.434396266937256,
+      "all_solutions_time": 4.365481376647949,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 390,
+      "vector_id": 25,
+      "target": 73015070,
+      "first_solution_time": 0.17461872100830078,
+      "all_solutions_time": 4.386984586715698,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 391,
+      "vector_id": 25,
+      "target": 66111803,
+      "first_solution_time": 0.448101282119751,
+      "all_solutions_time": 4.3773133754730225,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 392,
+      "vector_id": 25,
+      "target": 41310374,
+      "first_solution_time": 0.1495811939239502,
+      "all_solutions_time": 4.373587131500244,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 393,
+      "vector_id": 25,
+      "target": 106791106,
+      "first_solution_time": 0.21682977676391602,
+      "all_solutions_time": 4.451346158981323,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 394,
+      "vector_id": 25,
+      "target": 45100818,
+      "first_solution_time": 1.2175500392913818,
+      "all_solutions_time": 4.369272232055664,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 395,
+      "vector_id": 26,
+      "target": 61865167,
+      "first_solution_time": 0.03329753875732422,
+      "all_solutions_time": 4.400287628173828,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 396,
+      "vector_id": 26,
+      "target": 55645994,
+      "first_solution_time": 0.7473399639129639,
+      "all_solutions_time": 4.392228364944458,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 397,
+      "vector_id": 26,
+      "target": 107197798,
+      "first_solution_time": 0.9391634464263916,
+      "all_solutions_time": 4.460921764373779,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 398,
+      "vector_id": 26,
+      "target": 41541727,
+      "first_solution_time": 0.28754138946533203,
+      "all_solutions_time": 4.3952624797821045,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 399,
+      "vector_id": 26,
+      "target": 73368788,
+      "first_solution_time": 0.09479546546936035,
+      "all_solutions_time": 4.37935209274292,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 400,
+      "vector_id": 26,
+      "target": 86510642,
+      "first_solution_time": 4.18452262878418,
+      "all_solutions_time": 4.424472093582153,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 401,
+      "vector_id": 26,
+      "target": 46709640,
+      "first_solution_time": 0.27816176414489746,
+      "all_solutions_time": 4.382715463638306,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 402,
+      "vector_id": 26,
+      "target": 86773577,
+      "first_solution_time": 0.07547163963317871,
+      "all_solutions_time": 4.41019606590271,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 403,
+      "vector_id": 26,
+      "target": 46232800,
+      "first_solution_time": 0.03886747360229492,
+      "all_solutions_time": 4.3966965675354,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 404,
+      "vector_id": 26,
+      "target": 52978630,
+      "first_solution_time": 0.03491711616516113,
+      "all_solutions_time": 4.458308935165405,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 405,
+      "vector_id": 26,
+      "target": 74699962,
+      "first_solution_time": 0.1542365550994873,
+      "all_solutions_time": 4.492494821548462,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 406,
+      "vector_id": 26,
+      "target": 98484781,
+      "first_solution_time": 3.5011651515960693,
+      "all_solutions_time": 4.537943124771118,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 407,
+      "vector_id": 26,
+      "target": 84892747,
+      "first_solution_time": 2.5316078662872314,
+      "all_solutions_time": 4.470088481903076,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 408,
+      "vector_id": 26,
+      "target": 44981607,
+      "first_solution_time": 1.5174951553344727,
+      "all_solutions_time": 4.449466943740845,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 409,
+      "vector_id": 27,
+      "target": 112041612,
+      "first_solution_time": 2.4915502071380615,
+      "all_solutions_time": 4.499185800552368,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 410,
+      "vector_id": 27,
+      "target": 20293516,
+      "first_solution_time": 1.2159347534179688e-05,
+      "all_solutions_time": 4.3881895542144775,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 411,
+      "vector_id": 27,
+      "target": 40302968,
+      "first_solution_time": 2.7418136596679688e-05,
+      "all_solutions_time": 4.365483283996582,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 412,
+      "vector_id": 27,
+      "target": 97115663,
+      "first_solution_time": 2.0620384216308594,
+      "all_solutions_time": 4.313174724578857,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 413,
+      "vector_id": 27,
+      "target": 48277389,
+      "first_solution_time": 0.010643243789672852,
+      "all_solutions_time": 4.526336669921875,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 414,
+      "vector_id": 27,
+      "target": 40906118,
+      "first_solution_time": 1.1335289478302002,
+      "all_solutions_time": 4.40882420539856,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 415,
+      "vector_id": 27,
+      "target": 105773232,
+      "first_solution_time": 0.5525698661804199,
+      "all_solutions_time": 4.446552753448486,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 416,
+      "vector_id": 27,
+      "target": 69483947,
+      "first_solution_time": 0.5427837371826172,
+      "all_solutions_time": 4.374735355377197,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 417,
+      "vector_id": 27,
+      "target": 18720198,
+      "first_solution_time": 1.811981201171875e-05,
+      "all_solutions_time": 4.382534980773926,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 418,
+      "vector_id": 27,
+      "target": 34676795,
+      "first_solution_time": 1.3589138984680176,
+      "all_solutions_time": 4.391576290130615,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 419,
+      "vector_id": 27,
+      "target": 77962886,
+      "first_solution_time": 0.14759135246276855,
+      "all_solutions_time": 4.412115812301636,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 420,
+      "vector_id": 27,
+      "target": 126476387,
+      "first_solution_time": 1.0247836112976074,
+      "all_solutions_time": 4.461320400238037,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 421,
+      "vector_id": 27,
+      "target": 71412247,
+      "first_solution_time": 1.1952660083770752,
+      "all_solutions_time": 4.491598844528198,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 422,
+      "vector_id": 27,
+      "target": 85317106,
+      "first_solution_time": 3.4226675033569336,
+      "all_solutions_time": 4.420023441314697,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 423,
+      "vector_id": 27,
+      "target": 98174276,
+      "first_solution_time": 2.5203537940979004,
+      "all_solutions_time": 4.927640199661255,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 424,
+      "vector_id": 27,
+      "target": 86541222,
+      "first_solution_time": 0.4128437042236328,
+      "all_solutions_time": 5.210803270339966,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 425,
+      "vector_id": 27,
+      "target": 32536976,
+      "first_solution_time": 0.09724831581115723,
+      "all_solutions_time": 4.927260398864746,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 426,
+      "vector_id": 28,
+      "target": 131678222,
+      "first_solution_time": 3.4869730472564697,
+      "all_solutions_time": 4.427779912948608,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 427,
+      "vector_id": 28,
+      "target": 56467742,
+      "first_solution_time": 2.1884188652038574,
+      "all_solutions_time": 4.393482208251953,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 428,
+      "vector_id": 28,
+      "target": 129911567,
+      "first_solution_time": 0.8114073276519775,
+      "all_solutions_time": 4.439556360244751,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 429,
+      "vector_id": 28,
+      "target": 95495753,
+      "first_solution_time": 0.42170190811157227,
+      "all_solutions_time": 4.425330400466919,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 430,
+      "vector_id": 28,
+      "target": 83086957,
+      "first_solution_time": 1.3959567546844482,
+      "all_solutions_time": 4.401620864868164,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 431,
+      "vector_id": 28,
+      "target": 36756221,
+      "first_solution_time": 0.011637687683105469,
+      "all_solutions_time": 4.403201580047607,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 432,
+      "vector_id": 28,
+      "target": 53268692,
+      "first_solution_time": 0.0021772384643554688,
+      "all_solutions_time": 4.374857187271118,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 433,
+      "vector_id": 28,
+      "target": 109759223,
+      "first_solution_time": 2.5403990745544434,
+      "all_solutions_time": 4.454214811325073,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 434,
+      "vector_id": 28,
+      "target": 71370159,
+      "first_solution_time": 1.499708890914917,
+      "all_solutions_time": 4.402090549468994,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 435,
+      "vector_id": 28,
+      "target": 20744028,
+      "first_solution_time": 8.797645568847656e-05,
+      "all_solutions_time": 4.419321060180664,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 436,
+      "vector_id": 28,
+      "target": 136868926,
+      "first_solution_time": 4.1713433265686035,
+      "all_solutions_time": 4.481257438659668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 437,
+      "vector_id": 28,
+      "target": 15186297,
+      "first_solution_time": 1.0013580322265625e-05,
+      "all_solutions_time": 4.377155303955078,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 438,
+      "vector_id": 28,
+      "target": 113627844,
+      "first_solution_time": 0.38779163360595703,
+      "all_solutions_time": 4.421286106109619,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 439,
+      "vector_id": 28,
+      "target": 126098579,
+      "first_solution_time": 3.446686029434204,
+      "all_solutions_time": 4.430348873138428,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 440,
+      "vector_id": 29,
+      "target": 40919763,
+      "first_solution_time": 0.06917476654052734,
+      "all_solutions_time": 4.361299276351929,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 441,
+      "vector_id": 29,
+      "target": 75617376,
+      "first_solution_time": 0.27377820014953613,
+      "all_solutions_time": 4.379011154174805,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 442,
+      "vector_id": 29,
+      "target": 69415178,
+      "first_solution_time": 0.006580829620361328,
+      "all_solutions_time": 4.384324550628662,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 443,
+      "vector_id": 29,
+      "target": 53612333,
+      "first_solution_time": 0.07690215110778809,
+      "all_solutions_time": 4.611043930053711,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 444,
+      "vector_id": 29,
+      "target": 112231730,
+      "first_solution_time": 4.185842037200928,
+      "all_solutions_time": 4.6106884479522705,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 445,
+      "vector_id": 29,
+      "target": 23782258,
+      "first_solution_time": 0.0344083309173584,
+      "all_solutions_time": 4.518771648406982,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 446,
+      "vector_id": 29,
+      "target": 108892907,
+      "first_solution_time": 1.2795095443725586,
+      "all_solutions_time": 4.539421081542969,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 447,
+      "vector_id": 29,
+      "target": 64900653,
+      "first_solution_time": 3.0521445274353027,
+      "all_solutions_time": 4.45160436630249,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 448,
+      "vector_id": 29,
+      "target": 51795870,
+      "first_solution_time": 2.276449680328369,
+      "all_solutions_time": 4.446777105331421,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 449,
+      "vector_id": 29,
+      "target": 97977851,
+      "first_solution_time": 0.6224069595336914,
+      "all_solutions_time": 4.426511764526367,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 450,
+      "vector_id": 30,
+      "target": 75283488,
+      "first_solution_time": 2.53464937210083,
+      "all_solutions_time": 4.40508770942688,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 451,
+      "vector_id": 30,
+      "target": 37977907,
+      "first_solution_time": 0.03395652770996094,
+      "all_solutions_time": 4.394274950027466,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 452,
+      "vector_id": 30,
+      "target": 71487420,
+      "first_solution_time": 2.593787670135498,
+      "all_solutions_time": 4.392858982086182,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 453,
+      "vector_id": 30,
+      "target": 132793055,
+      "first_solution_time": 0.15040349960327148,
+      "all_solutions_time": 4.449816703796387,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 454,
+      "vector_id": 30,
+      "target": 92579345,
+      "first_solution_time": 0.3553159236907959,
+      "all_solutions_time": 4.410542011260986,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 455,
+      "vector_id": 30,
+      "target": 50748405,
+      "first_solution_time": 2.1583008766174316,
+      "all_solutions_time": 4.375597238540649,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 456,
+      "vector_id": 30,
+      "target": 58781284,
+      "first_solution_time": 0.5572564601898193,
+      "all_solutions_time": 4.377513885498047,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 457,
+      "vector_id": 30,
+      "target": 115150185,
+      "first_solution_time": 2.3406946659088135,
+      "all_solutions_time": 4.574513673782349,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 458,
+      "vector_id": 30,
+      "target": 49465811,
+      "first_solution_time": 2.316815137863159,
+      "all_solutions_time": 4.385216236114502,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 459,
+      "vector_id": 30,
+      "target": 60073669,
+      "first_solution_time": 0.6197822093963623,
+      "all_solutions_time": 4.408145189285278,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 460,
+      "vector_id": 30,
+      "target": 22228049,
+      "first_solution_time": 2.2134289741516113,
+      "all_solutions_time": 4.418065071105957,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 461,
+      "vector_id": 30,
+      "target": 43053248,
+      "first_solution_time": 0.0695798397064209,
+      "all_solutions_time": 4.399855136871338,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 462,
+      "vector_id": 30,
+      "target": 110564455,
+      "first_solution_time": 3.900848388671875,
+      "all_solutions_time": 4.444750785827637,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 463,
+      "vector_id": 31,
+      "target": 97286498,
+      "first_solution_time": 0.43616175651550293,
+      "all_solutions_time": 4.4362146854400635,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 464,
+      "vector_id": 31,
+      "target": 102259941,
+      "first_solution_time": 2.578181028366089,
+      "all_solutions_time": 4.782461404800415,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 465,
+      "vector_id": 31,
+      "target": 43322391,
+      "first_solution_time": 0.0005445480346679688,
+      "all_solutions_time": 4.510891437530518,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 466,
+      "vector_id": 31,
+      "target": 56999523,
+      "first_solution_time": 0.2820415496826172,
+      "all_solutions_time": 4.414937496185303,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 467,
+      "vector_id": 31,
+      "target": 28994055,
+      "first_solution_time": 1.0838775634765625,
+      "all_solutions_time": 4.403658390045166,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 468,
+      "vector_id": 31,
+      "target": 54280403,
+      "first_solution_time": 0.27819061279296875,
+      "all_solutions_time": 4.459491491317749,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 469,
+      "vector_id": 31,
+      "target": 87926875,
+      "first_solution_time": 0.9871702194213867,
+      "all_solutions_time": 4.4323694705963135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 470,
+      "vector_id": 31,
+      "target": 57429130,
+      "first_solution_time": 0.028064489364624023,
+      "all_solutions_time": 4.40135383605957,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 471,
+      "vector_id": 31,
+      "target": 49236437,
+      "first_solution_time": 2.2199411392211914,
+      "all_solutions_time": 4.4141294956207275,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 472,
+      "vector_id": 31,
+      "target": 113190085,
+      "first_solution_time": 0.2890310287475586,
+      "all_solutions_time": 4.680232286453247,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 473,
+      "vector_id": 31,
+      "target": 81700394,
+      "first_solution_time": 1.25575590133667,
+      "all_solutions_time": 4.461079835891724,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 474,
+      "vector_id": 31,
+      "target": 69036666,
+      "first_solution_time": 0.2820725440979004,
+      "all_solutions_time": 4.457178354263306,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 475,
+      "vector_id": 31,
+      "target": 35203217,
+      "first_solution_time": 0.05330324172973633,
+      "all_solutions_time": 4.389895439147949,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 476,
+      "vector_id": 31,
+      "target": 79927548,
+      "first_solution_time": 1.391322135925293,
+      "all_solutions_time": 4.446285009384155,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 477,
+      "vector_id": 31,
+      "target": 115870968,
+      "first_solution_time": 2.46913480758667,
+      "all_solutions_time": 4.493917942047119,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 478,
+      "vector_id": 31,
+      "target": 54525005,
+      "first_solution_time": 0.13682818412780762,
+      "all_solutions_time": 4.425084352493286,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 479,
+      "vector_id": 31,
+      "target": 76788435,
+      "first_solution_time": 2.560338258743286,
+      "all_solutions_time": 4.414373874664307,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 480,
+      "vector_id": 31,
+      "target": 35937317,
+      "first_solution_time": 0.0021572113037109375,
+      "all_solutions_time": 4.390398263931274,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 481,
+      "vector_id": 32,
+      "target": 79976506,
+      "first_solution_time": 2.230273723602295,
+      "all_solutions_time": 4.413570404052734,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 482,
+      "vector_id": 32,
+      "target": 95165495,
+      "first_solution_time": 0.9084100723266602,
+      "all_solutions_time": 4.445413112640381,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 483,
+      "vector_id": 32,
+      "target": 41296120,
+      "first_solution_time": 2.450321912765503,
+      "all_solutions_time": 4.390378952026367,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 484,
+      "vector_id": 32,
+      "target": 27787712,
+      "first_solution_time": 0.5557966232299805,
+      "all_solutions_time": 4.380641937255859,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 485,
+      "vector_id": 32,
+      "target": 103816453,
+      "first_solution_time": 0.07404351234436035,
+      "all_solutions_time": 4.482953786849976,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 486,
+      "vector_id": 32,
+      "target": 90745691,
+      "first_solution_time": 2.0245723724365234,
+      "all_solutions_time": 4.419969320297241,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 487,
+      "vector_id": 32,
+      "target": 84219060,
+      "first_solution_time": 1.1342284679412842,
+      "all_solutions_time": 4.426950931549072,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 488,
+      "vector_id": 32,
+      "target": 59347276,
+      "first_solution_time": 1.1032326221466064,
+      "all_solutions_time": 4.539902448654175,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 489,
+      "vector_id": 32,
+      "target": 89229131,
+      "first_solution_time": 1.2503459453582764,
+      "all_solutions_time": 4.592095851898193,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 490,
+      "vector_id": 32,
+      "target": 20870994,
+      "first_solution_time": 0.000270843505859375,
+      "all_solutions_time": 4.391368865966797,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 491,
+      "vector_id": 32,
+      "target": 101417149,
+      "first_solution_time": 2.2818498611450195,
+      "all_solutions_time": 4.450462102890015,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 492,
+      "vector_id": 32,
+      "target": 98902196,
+      "first_solution_time": 2.588022470474243,
+      "all_solutions_time": 4.456813812255859,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 493,
+      "vector_id": 32,
+      "target": 45826606,
+      "first_solution_time": 0.5681822299957275,
+      "all_solutions_time": 4.390240669250488,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 494,
+      "vector_id": 32,
+      "target": 56521769,
+      "first_solution_time": 0.3490438461303711,
+      "all_solutions_time": 4.390064477920532,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 495,
+      "vector_id": 33,
+      "target": 103520309,
+      "first_solution_time": 4.051931381225586,
+      "all_solutions_time": 4.451284170150757,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 496,
+      "vector_id": 33,
+      "target": 46434995,
+      "first_solution_time": 0.00040531158447265625,
+      "all_solutions_time": 4.368734359741211,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 497,
+      "vector_id": 33,
+      "target": 65457688,
+      "first_solution_time": 0.279376745223999,
+      "all_solutions_time": 4.389039039611816,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 498,
+      "vector_id": 33,
+      "target": 96975894,
+      "first_solution_time": 0.309725284576416,
+      "all_solutions_time": 4.447745323181152,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 499,
+      "vector_id": 33,
+      "target": 104525222,
+      "first_solution_time": 0.8671941757202148,
+      "all_solutions_time": 4.41624903678894,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 500,
+      "vector_id": 33,
+      "target": 92204834,
+      "first_solution_time": 1.1305720806121826,
+      "all_solutions_time": 4.410173416137695,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 501,
+      "vector_id": 33,
+      "target": 104502090,
+      "first_solution_time": 0.04570746421813965,
+      "all_solutions_time": 4.437758207321167,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 502,
+      "vector_id": 33,
+      "target": 87821305,
+      "first_solution_time": 0.2250359058380127,
+      "all_solutions_time": 4.392952919006348,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 503,
+      "vector_id": 33,
+      "target": 117203565,
+      "first_solution_time": 1.0003435611724854,
+      "all_solutions_time": 4.45720648765564,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 504,
+      "vector_id": 33,
+      "target": 67064586,
+      "first_solution_time": 0.17597007751464844,
+      "all_solutions_time": 4.389632701873779,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 505,
+      "vector_id": 33,
+      "target": 124157534,
+      "first_solution_time": 0.929358959197998,
+      "all_solutions_time": 4.443536758422852,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 506,
+      "vector_id": 33,
+      "target": 63653470,
+      "first_solution_time": 2.2150063514709473,
+      "all_solutions_time": 4.362369060516357,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 507,
+      "vector_id": 33,
+      "target": 46429996,
+      "first_solution_time": 0.14216303825378418,
+      "all_solutions_time": 4.397472858428955,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 508,
+      "vector_id": 33,
+      "target": 110625355,
+      "first_solution_time": 3.224104642868042,
+      "all_solutions_time": 4.422175407409668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 509,
+      "vector_id": 33,
+      "target": 82982426,
+      "first_solution_time": 1.2330877780914307,
+      "all_solutions_time": 4.41383171081543,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 510,
+      "vector_id": 33,
+      "target": 32706490,
+      "first_solution_time": 1.1208972930908203,
+      "all_solutions_time": 4.399651527404785,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 511,
+      "vector_id": 33,
+      "target": 89876679,
+      "first_solution_time": 2.2667815685272217,
+      "all_solutions_time": 4.476882696151733,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 512,
+      "vector_id": 34,
+      "target": 94380660,
+      "first_solution_time": 2.643369674682617,
+      "all_solutions_time": 4.437575101852417,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 513,
+      "vector_id": 34,
+      "target": 115936120,
+      "first_solution_time": 0.994575023651123,
+      "all_solutions_time": 4.504938125610352,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 514,
+      "vector_id": 34,
+      "target": 38694558,
+      "first_solution_time": 2.2449967861175537,
+      "all_solutions_time": 4.4834370613098145,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 515,
+      "vector_id": 34,
+      "target": 58090798,
+      "first_solution_time": 0.5492234230041504,
+      "all_solutions_time": 4.379746913909912,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 516,
+      "vector_id": 34,
+      "target": 67801592,
+      "first_solution_time": 1.22727370262146,
+      "all_solutions_time": 4.39240574836731,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 517,
+      "vector_id": 34,
+      "target": 45072027,
+      "first_solution_time": 0.337324857711792,
+      "all_solutions_time": 4.390916347503662,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 518,
+      "vector_id": 34,
+      "target": 56786183,
+      "first_solution_time": 3.41560435295105,
+      "all_solutions_time": 4.370055675506592,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 519,
+      "vector_id": 34,
+      "target": 100742466,
+      "first_solution_time": 1.7559964656829834,
+      "all_solutions_time": 4.428857326507568,
+      "solutions_count": 3
+    },
+    {
+      "task_index": 520,
+      "vector_id": 34,
+      "target": 87385329,
+      "first_solution_time": 2.8066787719726562,
+      "all_solutions_time": 4.397292137145996,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 521,
+      "vector_id": 34,
+      "target": 117506920,
+      "first_solution_time": 2.2425432205200195,
+      "all_solutions_time": 4.455113649368286,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 522,
+      "vector_id": 34,
+      "target": 22817189,
+      "first_solution_time": 0.004221677780151367,
+      "all_solutions_time": 4.388487100601196,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 523,
+      "vector_id": 34,
+      "target": 101350564,
+      "first_solution_time": 2.8482964038848877,
+      "all_solutions_time": 4.447439193725586,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 524,
+      "vector_id": 34,
+      "target": 35410805,
+      "first_solution_time": 1.6243348121643066,
+      "all_solutions_time": 4.399758338928223,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 525,
+      "vector_id": 34,
+      "target": 107194601,
+      "first_solution_time": 2.585439920425415,
+      "all_solutions_time": 4.4163384437561035,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 526,
+      "vector_id": 35,
+      "target": 113212798,
+      "first_solution_time": 3.345850944519043,
+      "all_solutions_time": 4.436784982681274,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 527,
+      "vector_id": 35,
+      "target": 47531239,
+      "first_solution_time": 0.01764655113220215,
+      "all_solutions_time": 4.441114187240601,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 528,
+      "vector_id": 35,
+      "target": 79262497,
+      "first_solution_time": 1.853109359741211,
+      "all_solutions_time": 4.73696756362915,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 529,
+      "vector_id": 35,
+      "target": 131710830,
+      "first_solution_time": 3.665464401245117,
+      "all_solutions_time": 4.47393274307251,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 530,
+      "vector_id": 35,
+      "target": 71822828,
+      "first_solution_time": 1.0847222805023193,
+      "all_solutions_time": 4.137458562850952,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 531,
+      "vector_id": 35,
+      "target": 91043441,
+      "first_solution_time": 0.07334256172180176,
+      "all_solutions_time": 4.566089868545532,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 532,
+      "vector_id": 35,
+      "target": 67154741,
+      "first_solution_time": 1.3750090599060059,
+      "all_solutions_time": 4.433003187179565,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 533,
+      "vector_id": 35,
+      "target": 72282060,
+      "first_solution_time": 0.3057854175567627,
+      "all_solutions_time": 4.404402256011963,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 534,
+      "vector_id": 35,
+      "target": 75455129,
+      "first_solution_time": 0.16084647178649902,
+      "all_solutions_time": 4.402385234832764,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 535,
+      "vector_id": 35,
+      "target": 69018913,
+      "first_solution_time": 0.13399934768676758,
+      "all_solutions_time": 4.4247002601623535,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 536,
+      "vector_id": 35,
+      "target": 63650279,
+      "first_solution_time": 0.5424792766571045,
+      "all_solutions_time": 4.389664888381958,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 537,
+      "vector_id": 35,
+      "target": 24859947,
+      "first_solution_time": 0.0671396255493164,
+      "all_solutions_time": 4.410174369812012,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 538,
+      "vector_id": 35,
+      "target": 45031233,
+      "first_solution_time": 0.5811808109283447,
+      "all_solutions_time": 4.425432443618774,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 539,
+      "vector_id": 35,
+      "target": 60893748,
+      "first_solution_time": 0.0431361198425293,
+      "all_solutions_time": 4.417980194091797,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 540,
+      "vector_id": 35,
+      "target": 32307481,
+      "first_solution_time": 0.46828150749206543,
+      "all_solutions_time": 4.361987352371216,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 541,
+      "vector_id": 35,
+      "target": 117484768,
+      "first_solution_time": 1.2731587886810303,
+      "all_solutions_time": 4.477266788482666,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 542,
+      "vector_id": 35,
+      "target": 29237298,
+      "first_solution_time": 0.0026645660400390625,
+      "all_solutions_time": 4.4094038009643555,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 543,
+      "vector_id": 36,
+      "target": 42327163,
+      "first_solution_time": 0.0012578964233398438,
+      "all_solutions_time": 4.4099509716033936,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 544,
+      "vector_id": 36,
+      "target": 61809579,
+      "first_solution_time": 1.2191855907440186,
+      "all_solutions_time": 4.417431116104126,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 545,
+      "vector_id": 36,
+      "target": 21796290,
+      "first_solution_time": 7.43865966796875e-05,
+      "all_solutions_time": 4.393299579620361,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 546,
+      "vector_id": 36,
+      "target": 73808215,
+      "first_solution_time": 0.2760171890258789,
+      "all_solutions_time": 4.4036970138549805,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 547,
+      "vector_id": 36,
+      "target": 80326124,
+      "first_solution_time": 1.122389316558838,
+      "all_solutions_time": 4.437027931213379,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 548,
+      "vector_id": 36,
+      "target": 77578459,
+      "first_solution_time": 0.31213808059692383,
+      "all_solutions_time": 4.419408082962036,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 549,
+      "vector_id": 36,
+      "target": 53251069,
+      "first_solution_time": 5.626678466796875e-05,
+      "all_solutions_time": 4.389136552810669,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 550,
+      "vector_id": 36,
+      "target": 37384473,
+      "first_solution_time": 0.136976957321167,
+      "all_solutions_time": 4.410905599594116,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 551,
+      "vector_id": 36,
+      "target": 84726403,
+      "first_solution_time": 0.2875173091888428,
+      "all_solutions_time": 4.482007741928101,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 552,
+      "vector_id": 36,
+      "target": 127563859,
+      "first_solution_time": 0.1768026351928711,
+      "all_solutions_time": 4.5287933349609375,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 553,
+      "vector_id": 36,
+      "target": 70336893,
+      "first_solution_time": 2.6061689853668213,
+      "all_solutions_time": 4.56159520149231,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 554,
+      "vector_id": 36,
+      "target": 23800064,
+      "first_solution_time": 0.001050710678100586,
+      "all_solutions_time": 4.4089319705963135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 555,
+      "vector_id": 36,
+      "target": 117347484,
+      "first_solution_time": 1.3232388496398926,
+      "all_solutions_time": 4.498736143112183,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 556,
+      "vector_id": 36,
+      "target": 87233060,
+      "first_solution_time": 0.16496801376342773,
+      "all_solutions_time": 4.457627058029175,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 557,
+      "vector_id": 36,
+      "target": 99770581,
+      "first_solution_time": 4.117975473403931,
+      "all_solutions_time": 4.494194984436035,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 558,
+      "vector_id": 36,
+      "target": 105982599,
+      "first_solution_time": 2.2382683753967285,
+      "all_solutions_time": 4.487699508666992,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 559,
+      "vector_id": 36,
+      "target": 20328515,
+      "first_solution_time": 0.0024309158325195312,
+      "all_solutions_time": 4.4507811069488525,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 560,
+      "vector_id": 36,
+      "target": 51070913,
+      "first_solution_time": 0.31348633766174316,
+      "all_solutions_time": 4.40585732460022,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 561,
+      "vector_id": 36,
+      "target": 58277566,
+      "first_solution_time": 1.1378450393676758,
+      "all_solutions_time": 4.396986961364746,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 562,
+      "vector_id": 36,
+      "target": 40778730,
+      "first_solution_time": 2.169173002243042,
+      "all_solutions_time": 4.41564154624939,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 563,
+      "vector_id": 37,
+      "target": 97826890,
+      "first_solution_time": 0.152878999710083,
+      "all_solutions_time": 4.433043718338013,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 564,
+      "vector_id": 37,
+      "target": 67769099,
+      "first_solution_time": 0.07349467277526855,
+      "all_solutions_time": 4.468378067016602,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 565,
+      "vector_id": 37,
+      "target": 102425580,
+      "first_solution_time": 2.3241653442382812,
+      "all_solutions_time": 4.47486686706543,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 566,
+      "vector_id": 37,
+      "target": 30428575,
+      "first_solution_time": 0.8264861106872559,
+      "all_solutions_time": 4.397044897079468,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 567,
+      "vector_id": 37,
+      "target": 24002503,
+      "first_solution_time": 0.011561870574951172,
+      "all_solutions_time": 4.3990936279296875,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 568,
+      "vector_id": 37,
+      "target": 41167136,
+      "first_solution_time": 0.0010724067687988281,
+      "all_solutions_time": 4.3795740604400635,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 569,
+      "vector_id": 37,
+      "target": 75658071,
+      "first_solution_time": 0.020563840866088867,
+      "all_solutions_time": 4.401425123214722,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 570,
+      "vector_id": 37,
+      "target": 59409467,
+      "first_solution_time": 0.0030570030212402344,
+      "all_solutions_time": 4.412973165512085,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 571,
+      "vector_id": 37,
+      "target": 130154410,
+      "first_solution_time": 2.6076560020446777,
+      "all_solutions_time": 4.502542495727539,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 572,
+      "vector_id": 37,
+      "target": 81122665,
+      "first_solution_time": 0.07778668403625488,
+      "all_solutions_time": 4.388415813446045,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 573,
+      "vector_id": 37,
+      "target": 100677659,
+      "first_solution_time": 2.5550434589385986,
+      "all_solutions_time": 4.452555179595947,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 574,
+      "vector_id": 37,
+      "target": 32892505,
+      "first_solution_time": 0.15263080596923828,
+      "all_solutions_time": 4.397412538528442,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 575,
+      "vector_id": 37,
+      "target": 133570122,
+      "first_solution_time": 2.9084274768829346,
+      "all_solutions_time": 4.493191719055176,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 576,
+      "vector_id": 37,
+      "target": 55465430,
+      "first_solution_time": 0.6242885589599609,
+      "all_solutions_time": 4.4197845458984375,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 577,
+      "vector_id": 37,
+      "target": 78546601,
+      "first_solution_time": 0.8854968547821045,
+      "all_solutions_time": 4.400294065475464,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 578,
+      "vector_id": 37,
+      "target": 72049614,
+      "first_solution_time": 0.017930269241333008,
+      "all_solutions_time": 4.393028736114502,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 579,
+      "vector_id": 37,
+      "target": 40903066,
+      "first_solution_time": 0.040628671646118164,
+      "all_solutions_time": 4.431994438171387,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 580,
+      "vector_id": 37,
+      "target": 101699881,
+      "first_solution_time": 1.2078299522399902,
+      "all_solutions_time": 4.435331344604492,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 581,
+      "vector_id": 37,
+      "target": 59565140,
+      "first_solution_time": 3.3252527713775635,
+      "all_solutions_time": 4.385480880737305,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 582,
+      "vector_id": 38,
+      "target": 133965525,
+      "first_solution_time": 1.2818357944488525,
+      "all_solutions_time": 4.207953691482544,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 583,
+      "vector_id": 38,
+      "target": 107566150,
+      "first_solution_time": 0.6922290325164795,
+      "all_solutions_time": 4.990139484405518,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 584,
+      "vector_id": 38,
+      "target": 35388724,
+      "first_solution_time": 0.3247525691986084,
+      "all_solutions_time": 4.594684362411499,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 585,
+      "vector_id": 38,
+      "target": 154294031,
+      "first_solution_time": 0.21091580390930176,
+      "all_solutions_time": 4.762805700302124,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 586,
+      "vector_id": 38,
+      "target": 149667229,
+      "first_solution_time": 4.342414140701294,
+      "all_solutions_time": 4.723380088806152,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 587,
+      "vector_id": 38,
+      "target": 57507696,
+      "first_solution_time": 0.020255088806152344,
+      "all_solutions_time": 4.592737674713135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 588,
+      "vector_id": 38,
+      "target": 127271315,
+      "first_solution_time": 4.045018911361694,
+      "all_solutions_time": 5.12761378288269,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 589,
+      "vector_id": 38,
+      "target": 72849848,
+      "first_solution_time": 3.6510636806488037,
+      "all_solutions_time": 4.4993720054626465,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 590,
+      "vector_id": 38,
+      "target": 151631294,
+      "first_solution_time": 3.339702606201172,
+      "all_solutions_time": 4.645319938659668,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 591,
+      "vector_id": 38,
+      "target": 87242972,
+      "first_solution_time": 1.1193230152130127,
+      "all_solutions_time": 4.4650795459747314,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 592,
+      "vector_id": 38,
+      "target": 77322566,
+      "first_solution_time": 0.6442568302154541,
+      "all_solutions_time": 4.4457056522369385,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 593,
+      "vector_id": 39,
+      "target": 92020350,
+      "first_solution_time": 2.3452439308166504,
+      "all_solutions_time": 4.443140268325806,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 594,
+      "vector_id": 39,
+      "target": 75047222,
+      "first_solution_time": 2.222519874572754,
+      "all_solutions_time": 4.624948263168335,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 595,
+      "vector_id": 39,
+      "target": 26513864,
+      "first_solution_time": 0.021572589874267578,
+      "all_solutions_time": 4.531208515167236,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 596,
+      "vector_id": 39,
+      "target": 53543351,
+      "first_solution_time": 1.159134864807129,
+      "all_solutions_time": 4.540900468826294,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 597,
+      "vector_id": 39,
+      "target": 44426927,
+      "first_solution_time": 2.243246555328369,
+      "all_solutions_time": 4.417200565338135,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 598,
+      "vector_id": 39,
+      "target": 37561046,
+      "first_solution_time": 0.04144406318664551,
+      "all_solutions_time": 4.494730472564697,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 599,
+      "vector_id": 39,
+      "target": 43133596,
+      "first_solution_time": 0.044968605041503906,
+      "all_solutions_time": 4.407518148422241,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 600,
+      "vector_id": 39,
+      "target": 23781046,
+      "first_solution_time": 2.5987625122070312e-05,
+      "all_solutions_time": 4.4661970138549805,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 601,
+      "vector_id": 39,
+      "target": 44726361,
+      "first_solution_time": 2.4249532222747803,
+      "all_solutions_time": 4.584093809127808,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 602,
+      "vector_id": 39,
+      "target": 85093101,
+      "first_solution_time": 0.04573225975036621,
+      "all_solutions_time": 4.433114528656006,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 603,
+      "vector_id": 39,
+      "target": 49209233,
+      "first_solution_time": 0.04787278175354004,
+      "all_solutions_time": 4.547094345092773,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 604,
+      "vector_id": 39,
+      "target": 103197537,
+      "first_solution_time": 0.6251273155212402,
+      "all_solutions_time": 4.45055627822876,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 605,
+      "vector_id": 40,
+      "target": 69983080,
+      "first_solution_time": 2.478654623031616,
+      "all_solutions_time": 4.401366233825684,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 606,
+      "vector_id": 40,
+      "target": 98434208,
+      "first_solution_time": 0.1592395305633545,
+      "all_solutions_time": 4.409255266189575,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 607,
+      "vector_id": 40,
+      "target": 37098116,
+      "first_solution_time": 0.0007574558258056641,
+      "all_solutions_time": 4.364332914352417,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 608,
+      "vector_id": 40,
+      "target": 55807425,
+      "first_solution_time": 0.5475664138793945,
+      "all_solutions_time": 4.3635618686676025,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 609,
+      "vector_id": 40,
+      "target": 21501318,
+      "first_solution_time": 0.1349477767944336,
+      "all_solutions_time": 4.351070880889893,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 610,
+      "vector_id": 40,
+      "target": 72301026,
+      "first_solution_time": 1.3613479137420654,
+      "all_solutions_time": 4.378644704818726,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 611,
+      "vector_id": 40,
+      "target": 54235476,
+      "first_solution_time": 0.813023567199707,
+      "all_solutions_time": 4.390078544616699,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 612,
+      "vector_id": 40,
+      "target": 55128528,
+      "first_solution_time": 0.006788730621337891,
+      "all_solutions_time": 4.38075065612793,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 613,
+      "vector_id": 40,
+      "target": 94723500,
+      "first_solution_time": 2.551461935043335,
+      "all_solutions_time": 4.461254358291626,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 614,
+      "vector_id": 40,
+      "target": 62814286,
+      "first_solution_time": 1.6565301418304443,
+      "all_solutions_time": 4.369656324386597,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 615,
+      "vector_id": 40,
+      "target": 16504553,
+      "first_solution_time": 2.4583804607391357,
+      "all_solutions_time": 4.362635612487793,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 616,
+      "vector_id": 40,
+      "target": 97672903,
+      "first_solution_time": 2.713473081588745,
+      "all_solutions_time": 4.445398330688477,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 617,
+      "vector_id": 40,
+      "target": 67646144,
+      "first_solution_time": 2.723173141479492,
+      "all_solutions_time": 4.3776350021362305,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 618,
+      "vector_id": 40,
+      "target": 42440729,
+      "first_solution_time": 0.010082721710205078,
+      "all_solutions_time": 4.380011796951294,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 619,
+      "vector_id": 41,
+      "target": 129724306,
+      "first_solution_time": 0.18578577041625977,
+      "all_solutions_time": 4.406142950057983,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 620,
+      "vector_id": 41,
+      "target": 75156122,
+      "first_solution_time": 3.5569539070129395,
+      "all_solutions_time": 4.359490871429443,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 621,
+      "vector_id": 41,
+      "target": 57931139,
+      "first_solution_time": 2.2162246704101562,
+      "all_solutions_time": 4.347738027572632,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 622,
+      "vector_id": 41,
+      "target": 93319567,
+      "first_solution_time": 2.7855124473571777,
+      "all_solutions_time": 4.397785902023315,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 623,
+      "vector_id": 41,
+      "target": 77404405,
+      "first_solution_time": 0.5616276264190674,
+      "all_solutions_time": 4.365808486938477,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 624,
+      "vector_id": 41,
+      "target": 102601478,
+      "first_solution_time": 3.825289487838745,
+      "all_solutions_time": 4.378356218338013,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 625,
+      "vector_id": 41,
+      "target": 118247390,
+      "first_solution_time": 0.7246668338775635,
+      "all_solutions_time": 4.397886037826538,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 626,
+      "vector_id": 41,
+      "target": 100644807,
+      "first_solution_time": 2.523345470428467,
+      "all_solutions_time": 4.400102376937866,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 627,
+      "vector_id": 41,
+      "target": 126311450,
+      "first_solution_time": 0.9974775314331055,
+      "all_solutions_time": 4.435828685760498,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 628,
+      "vector_id": 41,
+      "target": 89523782,
+      "first_solution_time": 0.29764389991760254,
+      "all_solutions_time": 4.377912521362305,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 629,
+      "vector_id": 41,
+      "target": 79195788,
+      "first_solution_time": 1.4345524311065674,
+      "all_solutions_time": 4.363149166107178,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 630,
+      "vector_id": 41,
+      "target": 90282990,
+      "first_solution_time": 0.006227970123291016,
+      "all_solutions_time": 4.369107723236084,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 631,
+      "vector_id": 41,
+      "target": 37761514,
+      "first_solution_time": 0.017394542694091797,
+      "all_solutions_time": 4.377691745758057,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 632,
+      "vector_id": 41,
+      "target": 46053000,
+      "first_solution_time": 2.2971444129943848,
+      "all_solutions_time": 4.363680839538574,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 633,
+      "vector_id": 42,
+      "target": 58022712,
+      "first_solution_time": 2.5339224338531494,
+      "all_solutions_time": 4.4027581214904785,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 634,
+      "vector_id": 42,
+      "target": 81723202,
+      "first_solution_time": 1.139540433883667,
+      "all_solutions_time": 4.399260759353638,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 635,
+      "vector_id": 42,
+      "target": 29886423,
+      "first_solution_time": 0.005449771881103516,
+      "all_solutions_time": 4.347555160522461,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 636,
+      "vector_id": 42,
+      "target": 47530195,
+      "first_solution_time": 0.27062177658081055,
+      "all_solutions_time": 4.353855133056641,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 637,
+      "vector_id": 42,
+      "target": 25452291,
+      "first_solution_time": 0.0031490325927734375,
+      "all_solutions_time": 4.362743139266968,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 638,
+      "vector_id": 42,
+      "target": 43941320,
+      "first_solution_time": 2.1578352451324463,
+      "all_solutions_time": 4.362009763717651,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 639,
+      "vector_id": 42,
+      "target": 34957011,
+      "first_solution_time": 0.5861799716949463,
+      "all_solutions_time": 4.413822174072266,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 640,
+      "vector_id": 42,
+      "target": 58800514,
+      "first_solution_time": 0.008745670318603516,
+      "all_solutions_time": 4.360607862472534,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 641,
+      "vector_id": 42,
+      "target": 22696901,
+      "first_solution_time": 0.004362583160400391,
+      "all_solutions_time": 4.33765172958374,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 642,
+      "vector_id": 42,
+      "target": 7043548,
+      "first_solution_time": 6.842613220214844e-05,
+      "all_solutions_time": 4.390730381011963,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 643,
+      "vector_id": 42,
+      "target": 67291273,
+      "first_solution_time": 1.1372625827789307,
+      "all_solutions_time": 4.3622236251831055,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 644,
+      "vector_id": 42,
+      "target": 114833726,
+      "first_solution_time": 1.7119817733764648,
+      "all_solutions_time": 4.41119647026062,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 645,
+      "vector_id": 42,
+      "target": 60804735,
+      "first_solution_time": 2.1628100872039795,
+      "all_solutions_time": 4.360094785690308,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 646,
+      "vector_id": 42,
+      "target": 54481506,
+      "first_solution_time": 1.0962564945220947,
+      "all_solutions_time": 4.337423801422119,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 647,
+      "vector_id": 42,
+      "target": 30073696,
+      "first_solution_time": 0.009521484375,
+      "all_solutions_time": 4.367382526397705,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 648,
+      "vector_id": 42,
+      "target": 61215432,
+      "first_solution_time": 0.005865335464477539,
+      "all_solutions_time": 4.3577117919921875,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 649,
+      "vector_id": 42,
+      "target": 66071123,
+      "first_solution_time": 0.20876383781433105,
+      "all_solutions_time": 4.36569619178772,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 650,
+      "vector_id": 42,
+      "target": 91151795,
+      "first_solution_time": 1.5622498989105225,
+      "all_solutions_time": 4.380367994308472,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 651,
+      "vector_id": 42,
+      "target": 118511502,
+      "first_solution_time": 1.7880282402038574,
+      "all_solutions_time": 4.40365195274353,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 652,
+      "vector_id": 43,
+      "target": 83527209,
+      "first_solution_time": 2.1903350353240967,
+      "all_solutions_time": 4.407459735870361,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 653,
+      "vector_id": 43,
+      "target": 108171305,
+      "first_solution_time": 0.06038689613342285,
+      "all_solutions_time": 4.416265487670898,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 654,
+      "vector_id": 43,
+      "target": 49285502,
+      "first_solution_time": 1.093881607055664,
+      "all_solutions_time": 4.356799602508545,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 655,
+      "vector_id": 43,
+      "target": 28552183,
+      "first_solution_time": 0.2016282081604004,
+      "all_solutions_time": 4.358865261077881,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 656,
+      "vector_id": 43,
+      "target": 87790269,
+      "first_solution_time": 0.2903287410736084,
+      "all_solutions_time": 4.393383264541626,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 657,
+      "vector_id": 43,
+      "target": 96105884,
+      "first_solution_time": 3.614490509033203,
+      "all_solutions_time": 4.4235146045684814,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 658,
+      "vector_id": 43,
+      "target": 28305081,
+      "first_solution_time": 0.3503739833831787,
+      "all_solutions_time": 4.361320495605469,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 659,
+      "vector_id": 43,
+      "target": 30049126,
+      "first_solution_time": 2.158902168273926,
+      "all_solutions_time": 4.366332769393921,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 660,
+      "vector_id": 43,
+      "target": 17982037,
+      "first_solution_time": 0.5388689041137695,
+      "all_solutions_time": 4.359102487564087,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 661,
+      "vector_id": 43,
+      "target": 67801487,
+      "first_solution_time": 0.5590763092041016,
+      "all_solutions_time": 4.371622085571289,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 662,
+      "vector_id": 43,
+      "target": 40281922,
+      "first_solution_time": 0.018029212951660156,
+      "all_solutions_time": 4.35750412940979,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 663,
+      "vector_id": 43,
+      "target": 73954778,
+      "first_solution_time": 2.4329633712768555,
+      "all_solutions_time": 4.3752195835113525,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 664,
+      "vector_id": 43,
+      "target": 52647641,
+      "first_solution_time": 0.5811872482299805,
+      "all_solutions_time": 4.359411239624023,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 665,
+      "vector_id": 44,
+      "target": 15725924,
+      "first_solution_time": 0.017907381057739258,
+      "all_solutions_time": 4.387134313583374,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 666,
+      "vector_id": 44,
+      "target": 58384275,
+      "first_solution_time": 0.0016448497772216797,
+      "all_solutions_time": 4.365069150924683,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 667,
+      "vector_id": 44,
+      "target": 124950996,
+      "first_solution_time": 2.2164113521575928,
+      "all_solutions_time": 4.409869909286499,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 668,
+      "vector_id": 44,
+      "target": 54104220,
+      "first_solution_time": 0.009635686874389648,
+      "all_solutions_time": 4.363846302032471,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 669,
+      "vector_id": 44,
+      "target": 61629235,
+      "first_solution_time": 0.8201034069061279,
+      "all_solutions_time": 4.365653038024902,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 670,
+      "vector_id": 44,
+      "target": 45999715,
+      "first_solution_time": 0.08015298843383789,
+      "all_solutions_time": 4.368280649185181,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 671,
+      "vector_id": 44,
+      "target": 104119685,
+      "first_solution_time": 2.426159143447876,
+      "all_solutions_time": 4.392028093338013,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 672,
+      "vector_id": 44,
+      "target": 28942289,
+      "first_solution_time": 1.076395034790039,
+      "all_solutions_time": 4.364213705062866,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 673,
+      "vector_id": 44,
+      "target": 133485938,
+      "first_solution_time": 2.3708701133728027,
+      "all_solutions_time": 4.414801836013794,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 674,
+      "vector_id": 44,
+      "target": 90053185,
+      "first_solution_time": 1.402329683303833,
+      "all_solutions_time": 4.374837160110474,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 675,
+      "vector_id": 44,
+      "target": 76752718,
+      "first_solution_time": 1.0825848579406738,
+      "all_solutions_time": 4.348069429397583,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 676,
+      "vector_id": 44,
+      "target": 48498292,
+      "first_solution_time": 0.5422205924987793,
+      "all_solutions_time": 4.339792251586914,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 677,
+      "vector_id": 44,
+      "target": 29889747,
+      "first_solution_time": 0.2685587406158447,
+      "all_solutions_time": 4.351633071899414,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 678,
+      "vector_id": 44,
+      "target": 60024882,
+      "first_solution_time": 1.0819377899169922,
+      "all_solutions_time": 4.407449960708618,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 679,
+      "vector_id": 44,
+      "target": 37923608,
+      "first_solution_time": 0.0006647109985351562,
+      "all_solutions_time": 4.334645986557007,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 680,
+      "vector_id": 44,
+      "target": 43737544,
+      "first_solution_time": 1.086944580078125,
+      "all_solutions_time": 4.38660192489624,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 681,
+      "vector_id": 44,
+      "target": 95954127,
+      "first_solution_time": 2.879995822906494,
+      "all_solutions_time": 4.388690710067749,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 682,
+      "vector_id": 44,
+      "target": 99592539,
+      "first_solution_time": 0.48364686965942383,
+      "all_solutions_time": 4.413022756576538,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 683,
+      "vector_id": 45,
+      "target": 100726557,
+      "first_solution_time": 1.773773431777954,
+      "all_solutions_time": 4.40085506439209,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 684,
+      "vector_id": 45,
+      "target": 85432257,
+      "first_solution_time": 3.717038154602051,
+      "all_solutions_time": 4.383958339691162,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 685,
+      "vector_id": 45,
+      "target": 42523100,
+      "first_solution_time": 0.0021514892578125,
+      "all_solutions_time": 4.347255229949951,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 686,
+      "vector_id": 45,
+      "target": 31286565,
+      "first_solution_time": 0.6042897701263428,
+      "all_solutions_time": 4.361955404281616,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 687,
+      "vector_id": 45,
+      "target": 66335647,
+      "first_solution_time": 0.684349775314331,
+      "all_solutions_time": 4.3596601486206055,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 688,
+      "vector_id": 45,
+      "target": 814254,
+      "first_solution_time": 0.0005466938018798828,
+      "all_solutions_time": 4.336731910705566,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 689,
+      "vector_id": 45,
+      "target": 72135261,
+      "first_solution_time": 2.1664280891418457,
+      "all_solutions_time": 4.375787258148193,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 690,
+      "vector_id": 45,
+      "target": 84092751,
+      "first_solution_time": 1.7306318283081055,
+      "all_solutions_time": 4.371980428695679,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 691,
+      "vector_id": 45,
+      "target": 142604695,
+      "first_solution_time": 2.1581573486328125,
+      "all_solutions_time": 4.400095462799072,
+      "solutions_count": 2
+    },
+    {
+      "task_index": 692,
+      "vector_id": 45,
+      "target": 104223346,
+      "first_solution_time": 2.9164137840270996,
+      "all_solutions_time": 4.404998540878296,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 693,
+      "vector_id": 46,
+      "target": 135477582,
+      "first_solution_time": 3.895740270614624,
+      "all_solutions_time": 4.427756309509277,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 694,
+      "vector_id": 46,
+      "target": 111516243,
+      "first_solution_time": 0.7904446125030518,
+      "all_solutions_time": 4.413703918457031,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 695,
+      "vector_id": 46,
+      "target": 43466801,
+      "first_solution_time": 2.7214298248291016,
+      "all_solutions_time": 4.378425598144531,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 696,
+      "vector_id": 46,
+      "target": 110559418,
+      "first_solution_time": 1.1059587001800537,
+      "all_solutions_time": 4.385500192642212,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 697,
+      "vector_id": 46,
+      "target": 96593574,
+      "first_solution_time": 1.6516528129577637,
+      "all_solutions_time": 4.380037069320679,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 698,
+      "vector_id": 46,
+      "target": 29621372,
+      "first_solution_time": 2.0742416381835938e-05,
+      "all_solutions_time": 4.342775821685791,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 699,
+      "vector_id": 46,
+      "target": 44777089,
+      "first_solution_time": 0.2747201919555664,
+      "all_solutions_time": 4.349671840667725,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 700,
+      "vector_id": 46,
+      "target": 66560334,
+      "first_solution_time": 3.9543886184692383,
+      "all_solutions_time": 4.363859176635742,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 701,
+      "vector_id": 46,
+      "target": 60373599,
+      "first_solution_time": 1.1437113285064697,
+      "all_solutions_time": 4.346856594085693,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 702,
+      "vector_id": 46,
+      "target": 28735653,
+      "first_solution_time": 0.00033664703369140625,
+      "all_solutions_time": 4.365031719207764,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 703,
+      "vector_id": 46,
+      "target": 103096200,
+      "first_solution_time": 2.568726062774658,
+      "all_solutions_time": 4.420209884643555,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 704,
+      "vector_id": 46,
+      "target": 71758858,
+      "first_solution_time": 1.559342622756958,
+      "all_solutions_time": 4.372424840927124,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 705,
+      "vector_id": 46,
+      "target": 84011433,
+      "first_solution_time": 3.837308168411255,
+      "all_solutions_time": 4.377222776412964,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 706,
+      "vector_id": 46,
+      "target": 26261366,
+      "first_solution_time": 0.0026535987854003906,
+      "all_solutions_time": 4.357734441757202,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 707,
+      "vector_id": 46,
+      "target": 110176123,
+      "first_solution_time": 4.20782470703125,
+      "all_solutions_time": 4.413289546966553,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 708,
+      "vector_id": 46,
+      "target": 52411945,
+      "first_solution_time": 0.17665624618530273,
+      "all_solutions_time": 4.361676216125488,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 709,
+      "vector_id": 46,
+      "target": 73539240,
+      "first_solution_time": 0.3154611587524414,
+      "all_solutions_time": 4.369682312011719,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 710,
+      "vector_id": 46,
+      "target": 29733363,
+      "first_solution_time": 0.017001628875732422,
+      "all_solutions_time": 4.364385604858398,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 711,
+      "vector_id": 46,
+      "target": 22109613,
+      "first_solution_time": 1.2159347534179688e-05,
+      "all_solutions_time": 4.361007928848267,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 712,
+      "vector_id": 47,
+      "target": 18961131,
+      "first_solution_time": 3.933906555175781e-05,
+      "all_solutions_time": 4.351911783218384,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 713,
+      "vector_id": 47,
+      "target": 19598132,
+      "first_solution_time": 0.8042776584625244,
+      "all_solutions_time": 4.3447089195251465,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 714,
+      "vector_id": 47,
+      "target": 55273001,
+      "first_solution_time": 1.8757829666137695,
+      "all_solutions_time": 4.337860822677612,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 715,
+      "vector_id": 47,
+      "target": 67320689,
+      "first_solution_time": 0.8133647441864014,
+      "all_solutions_time": 4.354810953140259,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 716,
+      "vector_id": 47,
+      "target": 54839479,
+      "first_solution_time": 0.2746307849884033,
+      "all_solutions_time": 4.348095178604126,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 717,
+      "vector_id": 47,
+      "target": 89252622,
+      "first_solution_time": 2.2157561779022217,
+      "all_solutions_time": 4.418110609054565,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 718,
+      "vector_id": 47,
+      "target": 114882385,
+      "first_solution_time": 0.4788806438446045,
+      "all_solutions_time": 4.38434100151062,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 719,
+      "vector_id": 47,
+      "target": 34392893,
+      "first_solution_time": 0.28853344917297363,
+      "all_solutions_time": 4.349074125289917,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 720,
+      "vector_id": 47,
+      "target": 61701713,
+      "first_solution_time": 0.023090839385986328,
+      "all_solutions_time": 4.339444637298584,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 721,
+      "vector_id": 47,
+      "target": 29966765,
+      "first_solution_time": 0.338454008102417,
+      "all_solutions_time": 4.341007947921753,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 722,
+      "vector_id": 47,
+      "target": 115547919,
+      "first_solution_time": 2.5263586044311523,
+      "all_solutions_time": 4.5863916873931885,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 723,
+      "vector_id": 47,
+      "target": 46812459,
+      "first_solution_time": 0.4450266361236572,
+      "all_solutions_time": 4.490361928939819,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 724,
+      "vector_id": 48,
+      "target": 104492438,
+      "first_solution_time": 0.8647129535675049,
+      "all_solutions_time": 4.369770526885986,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 725,
+      "vector_id": 48,
+      "target": 26075692,
+      "first_solution_time": 0.5651845932006836,
+      "all_solutions_time": 4.356120824813843,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 726,
+      "vector_id": 48,
+      "target": 124679374,
+      "first_solution_time": 1.7944257259368896,
+      "all_solutions_time": 4.417196989059448,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 727,
+      "vector_id": 48,
+      "target": 87131825,
+      "first_solution_time": 2.569700241088867,
+      "all_solutions_time": 4.3641197681427,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 728,
+      "vector_id": 48,
+      "target": 75005875,
+      "first_solution_time": 0.30518174171447754,
+      "all_solutions_time": 4.3613669872283936,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 729,
+      "vector_id": 48,
+      "target": 31118562,
+      "first_solution_time": 0.00027561187744140625,
+      "all_solutions_time": 4.349247694015503,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 730,
+      "vector_id": 48,
+      "target": 70042985,
+      "first_solution_time": 1.1618683338165283,
+      "all_solutions_time": 4.37034797668457,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 731,
+      "vector_id": 48,
+      "target": 53234083,
+      "first_solution_time": 0.009280204772949219,
+      "all_solutions_time": 4.366786003112793,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 732,
+      "vector_id": 48,
+      "target": 53834524,
+      "first_solution_time": 2.153787136077881,
+      "all_solutions_time": 4.344002723693848,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 733,
+      "vector_id": 48,
+      "target": 150445231,
+      "first_solution_time": 2.589055299758911,
+      "all_solutions_time": 4.415953874588013,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 734,
+      "vector_id": 49,
+      "target": 105671345,
+      "first_solution_time": 4.287818193435669,
+      "all_solutions_time": 4.3978118896484375,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 735,
+      "vector_id": 49,
+      "target": 80862029,
+      "first_solution_time": 0.6056256294250488,
+      "all_solutions_time": 4.341235637664795,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 736,
+      "vector_id": 49,
+      "target": 124428748,
+      "first_solution_time": 2.5039472579956055,
+      "all_solutions_time": 4.4272379875183105,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 737,
+      "vector_id": 49,
+      "target": 88999275,
+      "first_solution_time": 2.2547152042388916,
+      "all_solutions_time": 4.354825973510742,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 738,
+      "vector_id": 49,
+      "target": 31673368,
+      "first_solution_time": 2.2267935276031494,
+      "all_solutions_time": 4.348266839981079,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 739,
+      "vector_id": 49,
+      "target": 43271102,
+      "first_solution_time": 0.8110837936401367,
+      "all_solutions_time": 4.420594930648804,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 740,
+      "vector_id": 49,
+      "target": 59136315,
+      "first_solution_time": 1.0964038372039795,
+      "all_solutions_time": 4.358267307281494,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 741,
+      "vector_id": 49,
+      "target": 59584132,
+      "first_solution_time": 1.1227924823760986,
+      "all_solutions_time": 4.380247592926025,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 742,
+      "vector_id": 49,
+      "target": 65381591,
+      "first_solution_time": 0.2690696716308594,
+      "all_solutions_time": 4.362073659896851,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 743,
+      "vector_id": 49,
+      "target": 36071551,
+      "first_solution_time": 3.2506215572357178,
+      "all_solutions_time": 4.349859237670898,
+      "solutions_count": 1
+    },
+    {
+      "task_index": 744,
+      "vector_id": 49,
+      "target": 47340216,
+      "first_solution_time": 0.010015010833740234,
+      "all_solutions_time": 4.345523834228516,
+      "solutions_count": 1
+    }
+  ]
+}
