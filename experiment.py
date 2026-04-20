@@ -142,6 +142,7 @@ def task5_genetic(
         max_no_improve_counter=2,
         max_tasks=None,
         seed=2026,
+        use_uniform_crossover=False,
 ):
     """
     Решение задач генетическим алгоритмом.
@@ -190,7 +191,8 @@ def task5_genetic(
             generations=generations,
             mutation_rate=mutation_rate,
             time_limit=time_limit,
-            no_improve_limit=max_no_improve_counter
+            no_improve_limit=max_no_improve_counter,
+            use_uniform_crossover=use_uniform_crossover,
         )
 
         results.append({
@@ -235,4 +237,9 @@ def run_all():
 
 
 if __name__ == "__main__":
-    run_all()
+    # run_all()
+    task5_genetic(
+        seed=2026,
+        use_uniform_crossover=True,
+        output_path="data/genetic_uniform_crossover.json"
+    )

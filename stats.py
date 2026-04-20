@@ -103,4 +103,7 @@ def task6_statistics(
 
 
 if __name__ == "__main__":
-    task6_statistics()
+    task6_statistics(
+        genetic_path="data/genetic_uniform_crossover.json",
+        output_path="data/table5_uniform_crossover.txt"
+    )

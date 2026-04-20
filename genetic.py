@@ -26,6 +26,19 @@ def crossover(parent1, parent2):
     return parent1[:point] + parent2[point:], parent2[:point] + parent1[point:]
 
 
+def uniform_crossover(parent1, parent2, prob=0.5):
+    child1 = []
+    child2 = []
+    for p1, p2 in zip(parent1, parent2):
+        if random.random() < prob:
+            child1.append(p1)
+            child2.append(p2)
+        else:
+            child1.append(p2)
+            child2.append(p1)
+    return child1, child2
+
+
 def mutate(individual, mutation_rate=0.02):
     for i in range(len(individual)):
         if random.random() < mutation_rate:
@@ -41,6 +54,7 @@ def solve_genetic(
     mutation_rate=0.05,
     time_limit=10,
     no_improve_limit=2,
+    use_uniform_crossover=False,
 ):
     n = len(vector)
     start_time = time.time()
@@ -94,7 +108,10 @@ def solve_genetic(
         while len(new_population) < population_size:
             p1 = tournament_selection(population, scores)
             p2 = tournament_selection(population, scores)
-            child1, child2 = crossover(p1, p2)
+            if use_uniform_crossover:
+                child1, child2 = uniform_crossover(p1, p2)
+            else:
+                child1, child2 = crossover(p1, p2)
             child1 = mutate(child1, mutation_rate)
             new_population.append(child1)
             if len(new_population) < population_size:
